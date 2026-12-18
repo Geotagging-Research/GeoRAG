@@ -1,0 +1,306 @@
+GT,Pred,R@1,Language,Region,Category,Difficulty,_disambig_cat,Pred_nodisambig
+Golden Temple,Anandpur Sahib,0.0,Telugu,Asia,Religious Site,Hard (Zero Overlap),regression,Golden Temple
+Meenakshi Temple,Meenakshi Temple,1.0,Odia,Asia,Historical Site,Hard (Zero Overlap),rescue,Chamundi Temple
+Qutub Minar,Chand Minar,0.0,Odia,Asia,Monument,Hard (Zero Overlap),regression,Qutub Minar
+Rastrapati Nilayam,Rastrapati Nilayam,1.0,Telugu,Asia,Historical Site,Hard (Zero Overlap),rescue,Rastrapati Bhavan
+Chowmahalla Palace,Lakshmi Vilas Palace,0.0,Telugu,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Bangalore Palace
+Dholavira Archaeological Site,Dholavira Archaeological Site,1.0,Gujarati,Asia,Historical Site,Hard (Zero Overlap),rescue,Rani Ki Vav
+Bada Bagh,Bada Bagh,1.0,Hindi,Asia,Monument,Hard (Zero Overlap),rescue,Orchha Cenotaphs
+Virasat-e-Khalsa,Takht Sri Kesgarh Sahib,0.0,Punjabi,Asia,Religious Site,Hard (Zero Overlap),regression,Virasat-e-Khalsa
+Kalka Shimla Railway,Chhatrapati Shivaji Terminus,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Coromandel Driving Creek Railway
+Chunar Fort,Chunar Fort,1.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),rescue,Chitradurga Fort
+Pratapgad Fort,Chitradurga Fort,0.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Lohagad Fort
+Lohagad Fort,Lonavala,0.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Nandi Hills
+Bhojeshwar Temple,Brihadeeswarar Temple,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),regression,Bhojeshwar Temple
+Raipur Mahant Ghasidas Museum,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Indian Museum
+Jagannathpur Temple,Jagannath Temple,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),regression,Jagannathpur Temple
+Patna Sahib Gurudwara,Anandpur Sahib,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),regression,Patna Sahib Gurudwara
+Indian Museum,Indian Museum,1.0,Bengali,Asia,Historical Site,Hard (Zero Overlap),rescue,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya
+Kamakhya Temple,Kamakhya Temple,1.0,Assamese,Asia,Religious Site,Hard (Zero Overlap),rescue,Danteshwari Temple
+Ujjayanta Palace,Thirumalai Nayakkar Palace,0.0,Bengali,Asia,Palace,Hard (Zero Overlap),lateral_wrong,Orchha Fort Complex
+Neermahal Palace,Neermahal Palace,1.0,Bengali,Asia,Palace,Hard (Zero Overlap),rescue,Jal Mahal
+Kohima War Cemetery,Kohima War Cemetery,1.0,Bengali,Asia,Historical Site,Hard (Zero Overlap),rescue,Auschwitz I and II
+Tirumala Tirupati Temple,Tirumala Tirupati Temple,1.0,Telugu,Asia,Religious Site,Hard (Zero Overlap),rescue,Mayapur ISKCON Temple
+Basara Saraswati Temple,Basara Saraswati Temple,1.0,Telugu,Asia,Religious Site,Hard (Zero Overlap),rescue,Vaishno Devi Temple
+Thousand Pillar Temple,Ramappa Temple,0.0,Telugu,Asia,Religious Site,Hard (Zero Overlap),regression,Thousand Pillar Temple
+Vivekananda Rock Memorial,Angkor Sunrise Reflection,0.0,Tamil,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Angkor Wat Sunrise
+Guruvayur Temple,Tirumala Tirupati Temple,0.0,Malayalam,Asia,Religious Site,Hard (Zero Overlap),regression,Guruvayur Temple
+Hill Palace Museum,Mattancherry Palace,0.0,Malayalam,Asia,Historical Site,Hard (Zero Overlap),regression,Hill Palace Museum
+INS Kurusura Submarine Museum,INS Kurusura Submarine Museum,1.0,Telugu,Asia,Historical Site,Hard (Zero Overlap),rescue,Vasa Museum
+Vaishno Devi Temple,Parasnath Hills,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Kumano Kodo Pilgrimage
+Thiksey Monastery,Ravangla Buddha Park,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),regression,Thiksey Monastery
+Lamayuru Monastery,Lamayuru Monastery,1.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),rescue,Ravangla Buddha Park
+Surajkund,Chand Baori,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Surajkund
+Sukhna Lake,Kankaria Lake,0.0,Hindi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Ward’s Lake
+Parashar Lake,Parashar Lake,1.0,Hindi,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Nainital Lake
+Karnala Bird Sanctuary,Bwindi Impenetrable Forest,0.0,Marathi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Dooars Forest
+Chitrakote Falls,Athirappilly Falls,0.0,Hindi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Dudhsagar Falls
+Pobitora Wildlife Sanctuary,Balpakram National Park,0.0,Assamese,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Periyar Wildlife Sanctuary
+Manas National Park,Dooars Forest,0.0,Assamese,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Rajaji National Park
+Shillong Peak,Mawlynnong Living Root Bridges,0.0,Khasi,Asia,Natural Attraction,Medium (Partial Overlap),lateral_wrong,Mawphlang Sacred Forest
+Balpakram National Park,Sonamarg,0.0,Garo,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Ram Janmabhoomi
+Mechuka Valley,Zanskar Valley,0.0,Hindi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Mussoorie Hills
+Nagarjuna Sagar Dam,Bhakra Nangal Dam,0.0,Telugu,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Hirakud Dam
+Nandi Hills,Lonavala,0.0,Kannada,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Mussoorie Hills
+Talakaveri,Danteshwari Temple,0.0,Kannada,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Tirumala Tirupati Temple
+Yelagiri Hills,Yelagiri Hills,1.0,Tamil,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Kodaikanal
+Shalimar Bagh,Shalimar Bagh,1.0,Urdu,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Achabal Garden
+Patnitop,Auli,0.0,Dogri,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Kufri
+Cotton University,Osmania University,0.0,Assamese,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Presidency University
+Mahatma Gandhi Kashi Vidyapith,Mahatma Gandhi Kashi Vidyapith,1.0,Hindi,Asia,Educational Institution,Hard (Zero Overlap),rescue,Osmania University
+Dr. B. R. Ambedkar University,Jawaharlal Nehru University,0.0,Hindi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Panjab University
+National Institute of Design Ahmedabad,National Institute of Design Ahmedabad,1.0,Gujarati,Asia,Educational Institution,Hard (Zero Overlap),rescue,Shiv Nadar University
+ISB Hyderabad,ISB Hyderabad,1.0,Telugu,Asia,Educational Institution,Hard (Zero Overlap),rescue,Indian Institute of Management Kozhikode
+Hornbill Festival,Hornbill Festival,1.0,Nagamese,Asia,Festival,Medium (Partial Overlap),rescue,Reiek Heritage Village
+International Kite Festival Ahmedabad,International Kite Festival Ahmedabad,1.0,Gujarati,Asia,Festival,Hard (Zero Overlap),rescue,Thrissur Pooram
+Hemis Festival,Hemis Monastery,0.0,Hindi,Asia,Festival,Hard (Zero Overlap),regression,Hemis Festival
+Red Fort,Pyramids of Giza,0.0,Tamil,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Angkor Thom
+Qutub Minar,Mysore Palace,0.0,Odia,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Mysuru Dasara Festival
+Ellora Caves,Badami Cave Temples,0.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Sirpur Archaeological Site
+Howrah Bridge,Kolkata Howrah Bridge,0.0,Bengali,Asia,Monument,Hard (Zero Overlap),regression,Howrah Bridge
+Hawa Mahal,Salim Singh Ki Haveli,0.0,Hindi,Asia,Monument,Hard (Zero Overlap),regression,Hawa Mahal
+Junagarh Fort,Taragarh Fort,0.0,Rajasthani,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Orchha Cenotaphs
+Kumbhalgarh Fort,Taragarh Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Amer Fort
+Ranthambore Fort,Chitradurga Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Gingee Fort
+Sinhagad Fort,Sinhagad Fort,1.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),rescue,Torna Fort
+Raigad Fort,Raigad Fort,1.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),rescue,Torna Fort
+Shaniwar Wada,Raigad Fort,0.0,Marathi,Asia,Historical Site,Hard (Zero Overlap),regression,Shaniwar Wada
+Padmanabhaswamy Temple,Rock Fort Temple,0.0,Tamil,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Meenakshi Temple
+Cellular Jail,Cellular Jail,1.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),rescue,INA Memorial
+Rumi Darwaza,Buland Darwaza,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Rumi Darwaza
+Jhansi Fort,Chitradurga Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Kittur Fort
+Safdarjung Tomb,Bibi Ka Maqbara,0.0,Urdu,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Humayun’s Tomb
+Cooch Behar Palace,Cooch Behar Palace,1.0,Bengali,Asia,Palace,Hard (Zero Overlap),rescue,Bamburgh Castle
+Basilica of Bom Jesus,Basilica of Bom Jesus,1.0,Konkani,Asia,Monument,Hard (Zero Overlap),rescue,Goa Portuguese Churches
+Chapora Fort,Bekal Beach,0.0,Konkani,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Fort Kochi Beach
+Gingee Fort,Chitradurga Fort,0.0,Tamil,Asia,Historical Site,Hard (Zero Overlap),regression,Gingee Fort
+Ramappa Temple,Ramappa Temple,1.0,Telugu,Asia,Religious Site,Hard (Zero Overlap),rescue,Thousand Pillar Temple
+Pangong Lake,Chopta Tungnath,0.0,Ladakhi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Great Wall of China
+Nubra Valley,Yellow Mountain,0.0,Ladakhi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Chopta Tungnath
+Magnetic Hill,Chopta Tungnath,0.0,Ladakhi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Great Wall of China
+Zanskar Valley,Chopta Tungnath,0.0,Ladakhi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Chand Baori
+Darjeeling Hills,Darjeeling Hills,1.0,Bengali,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Munnar Tea Gardens
+Haflong Hills,Pahalgam,0.0,Assamese,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Betaab Valley
+Living Root Bridges,Chiang Rai White Temple,0.0,Khasi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Bibi Ka Maqbara
+Dawki River,Jyotisar,0.0,Khasi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Hemkund Sahib
+Loktak Lake,Deekshabhoomi,0.0,Meitei,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Rani Ki Vav
+Dzukou Valley,Skellig Michael,0.0,Angami,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Hill of Crosses
+Tawang Valley,Chopta Tungnath,0.0,Monpa,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Yungang Grottoes
+Yumthang Valley,Valley of Flowers,0.0,Nepali,Asia,Natural Attraction,Hard (Zero Overlap),regression,Yumthang Valley
+Nathula Pass,Sela Pass,0.0,Nepali,Asia,Natural Attraction,Hard (Zero Overlap),regression,Nathula Pass
+Gurudongmar Lake,Tawang Valley,0.0,Nepali,Asia,Natural Attraction,Hard (Zero Overlap),regression,Gurudongmar Lake
+Rann of Kutch,Rann of Kutch,1.0,Gujarati,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Sonamarg
+Agumbe Rainforest,Western Ghats,0.0,Kannada,Asia,Natural Attraction,Hard (Zero Overlap),regression,Agumbe Rainforest
+Kodaikanal,Pahalgam,0.0,Tamil,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Betaab Valley
+Mudumalai National Park,Nagarhole National Park,0.0,Tamil,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Jim Corbett National Park
+Dhanushkodi Beach,Kynance Cove,0.0,Tamil,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Lulworth Cove
+Periyar Wildlife Sanctuary,Periyar Wildlife Sanctuary,1.0,Malayalam,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Tadoba National Park
+Palolem Beach,Palolem Beach,1.0,Konkani,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Gokarna Beach
+Radhanagar Beach,Lençóis Maranhenses,0.0,Bengali,Asia,Natural Attraction,Hard (Zero Overlap),regression,Radhanagar Beach
+Diu Beach,Diu Beach,1.0,Gujarati,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Chapora Fort
+Indian Institute of Science,Indian Institute of Technology Madras,0.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),regression,Indian Institute of Science
+Indian Institute of Technology Bombay,Indian Institute of Science,0.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Indian Institute of Technology Guwahati
+Indian Institute of Technology Delhi,Indian Institute of Technology Guwahati,0.0,Hindi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Indian Institute of Science
+Indian Institute of Technology Madras,Indian Institute of Science,0.0,Tamil,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,University of Hyderabad
+Indian Institute of Technology Kharagpur,National Institute of Technology Rourkela,0.0,Bengali,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Birla Institute of Technology Mesra
+Indian Institute of Technology Hyderabad,Indian Institute of Technology Guwahati,0.0,Telugu,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Indian Institute of Technology BHU
+Indian Institute of Management Ahmedabad,Indian Institute of Management Kozhikode,0.0,Gujarati,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,KIIT University
+Indian Institute of Management Bangalore,Indian Institute of Management Ahmedabad,0.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Indian Institute of Management Kozhikode
+Indian Institute of Management Calcutta,Indian Institute of Management Calcutta,1.0,Bengali,Asia,Educational Institution,Hard (Zero Overlap),rescue,ISB Hyderabad
+University of Calcutta,Presidency University,0.0,Bengali,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Ravenshaw University
+Mumbai University,Mumbai University,1.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),rescue,University of Cambridge
+Manipal Academy of Higher Education,Manipal Academy of Higher Education,1.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),rescue,SRM Institute of Science and Technology
+Chandigarh University,VIT University,0.0,Punjabi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,KIIT University
+Lovely Professional University,Calicut University,0.0,Punjabi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,VIT University
+Sikkim University,Sikkim University,1.0,Nepali,Asia,Educational Institution,Hard (Zero Overlap),rescue,Himachal Pradesh University
+Pondicherry University,Pondicherry University,1.0,Tamil,Asia,Educational Institution,Hard (Zero Overlap),rescue,Manipal Academy of Higher Education
+Cochin University of Science and Technology,Cochin University of Science and Technology,1.0,Malayalam,Asia,Educational Institution,Hard (Zero Overlap),rescue,Andhra University
+Bangalore University,University of Kerala,0.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,IISER Pune
+Mysore University,Osmania University,0.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),regression,Mysore University
+National Institute of Technology Surathkal,National Institute of Technology Surathkal,1.0,Kannada,Asia,Educational Institution,Hard (Zero Overlap),rescue,Ross Island
+National Institute of Technology Warangal,National Institute of Technology Surathkal,0.0,Telugu,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Indian Institute of Technology Guwahati
+Tata Institute of Fundamental Research,Tata Institute of Fundamental Research,1.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),rescue,Indian Institute of Science
+Tata Institute of Social Sciences,Savitribai Phule Pune University,0.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),lateral_wrong,Jadavpur University
+AIIMS Delhi,AIIMS Delhi,1.0,Hindi,Asia,Educational Institution,Hard (Zero Overlap),rescue,Armed Forces Medical College
+Armed Forces Medical College,Armed Forces Medical College,1.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),rescue,AIIMS Delhi
+National Defence Academy,National Defence Academy,1.0,Marathi,Asia,Educational Institution,Hard (Zero Overlap),rescue,Armed Forces Medical College
+Mont Saint-Michel,St. Michael's Mount,0.0,French,Europe,Historical Site,Hard (Zero Overlap),regression,Mont Saint-Michel
+Colosseum of Rhodes,Rhodes Colossus Site,0.0,Greek,Europe,Historical Site,Hard (Zero Overlap),regression,Colosseum of Rhodes
+Park Guell,Park Guell,1.0,Spanish,Europe,Monument,Hard (Zero Overlap),rescue,Giant's House Akaroa
+Sagunto Castle,Carthage Ruins,0.0,Spanish,Europe,Historical Site,Hard (Zero Overlap),regression,Sagunto Castle
+Alcazar of Segovia,Alcazar of Segovia,1.0,Spanish,Europe,Historical Site,Hard (Zero Overlap),rescue,Cuenca Hanging Houses
+Yellow Mountain,Yellow Mountains,0.0,Chinese,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Mount Huangshan
+Batu Caves,Meenakshi Temple,0.0,Tamil,Asia,Religious Site,Hard (Zero Overlap),regression,Batu Caves
+Palm Jumeirah,Palm Jumeirah,1.0,Arabic,Asia,Tourist Attraction,Hard (Zero Overlap),rescue,Burj Al Arab
+Easter Island Moai,Easter Island,0.0,English,Americas,Historical Site,Easy (High Overlap),regression,Easter Island Moai
+Abu Simbel,Martand Sun Temple,0.0,Arabic,Africa,Historical Site,Hard (Zero Overlap),regression,Abu Simbel
+Fiordland,Fiordland,1.0,English,Oceania,Natural Attraction,Easy (High Overlap),rescue,Mitre Peak
+Harvard University,Harvard University,1.0,English,Americas,Educational Institution,Easy (High Overlap),rescue,Yale University
+Sahara,Sahara,1.0,English,Africa,Natural Attraction,Easy (High Overlap),rescue,Sahara Desert
+Chocolate Hills,Chocolate Hills,1.0,English,Asia,Natural Attraction,Easy (High Overlap),rescue,Pitons
+Mount Roraima,Atacama Desert,0.0,English,Americas,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Torres del Paine
+Louvre,Louvre,1.0,French,Europe,Tourist Attraction,Medium (Partial Overlap),rescue,Louvre Museum
+Troy,Troy Ancient City,0.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),regression,Troy
+Gallipoli,Normandy D-Day Beaches,0.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),regression,Gallipoli
+Haridwar Ghat,Triveni Sangam,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Dashashwamedh Ghat
+Hauz Khas Village,Hauz Khas Village,1.0,English,Asia,Tourist Attraction,Easy (High Overlap),rescue,Hauz Khas
+Sacred Cenotes of Chichen Itza,Chichen Itza Cenote Sagrado,0.0,Spanish,Americas,Natural Attraction,Medium (Partial Overlap),regression,Sacred Cenotes of Chichen Itza
+Skellig Michael,Skellig Michael,1.0,English,Europe,Historical Site,Medium (Partial Overlap),rescue,Meteora Monasteries
+Altamira Cave,Lascaux Cave,0.0,Spanish,Europe,Historical Site,Hard (Zero Overlap),regression,Altamira Cave
+CERN,CERN,1.0,French,Europe,Research Institution,Hard (Zero Overlap),rescue,Large Hadron Collider
+Sintra,Sintra Palaces,0.0,Portuguese,Europe,Tourist Attraction,Hard (Zero Overlap),regression,Sintra
+Mostar Bridge,Old Bridge Mostar,0.0,Bosnian,Europe,Historical Site,Hard (Zero Overlap),regression,Mostar Bridge
+Todai-ji,Nara Todai-ji Temple,0.0,Japanese,Asia,Religious Site,Hard (Zero Overlap),regression,Todai-ji
+Jiuzhaigou,Jiuzhaigou,1.0,Chinese,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Jiuzhaigou Valley
+Li River Cruise,Li River,0.0,Chinese,Asia,Natural Attraction,Hard (Zero Overlap),regression,Li River Cruise
+Rainbow Mountain,Rainbow Mountain,1.0,Spanish,Americas,Natural Attraction,Hard (Zero Overlap),rescue,Quebrada de Humahuaca
+Teotihuacan,Teotihuacan,1.0,Spanish,Americas,Historical Site,Hard (Zero Overlap),rescue,Chichen Itza
+Tulum Underground Cenotes,Sacred Cenotes of Chichen Itza,0.0,Spanish,Americas,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Teotihuacan
+Atacama Desert,Atacama Desert,1.0,Spanish,Americas,Natural Attraction,Hard (Zero Overlap),rescue,San Pedro de Atacama Geysers
+Sahara Tadrart Acacus,Tsodilo Hills,0.0,Arabic,Africa,Historical Site,Hard (Zero Overlap),regression,Sahara Tadrart Acacus
+Virunga Mountains,Virunga Mountains,1.0,French,Africa,Natural Attraction,Hard (Zero Overlap),rescue,Mount Nyiragongo
+Petra Treasury,Petra,0.0,Swahili,Asia,Historical Site,Hard (Zero Overlap),regression,Petra Treasury
+Rotorua Wai-O-Tapu,Whakarewarewa,0.0,Maori,Oceania,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Rapa Nui Rano Raraku
+Bay of Plenty,Bay of Plenty,1.0,English,Oceania,Natural Attraction,Easy (High Overlap),rescue,Kizhi Island
+Delphi Oracle Site,Delphi,0.0,Greek,Europe,Historical Site,Hard (Zero Overlap),regression,Delphi Oracle Site
+Knossos Palace,Knossos,0.0,Greek,Europe,Historical Site,Hard (Zero Overlap),regression,Knossos Palace
+Rhodes Colossus Site,Rhodes Colossus Site,1.0,Greek,Europe,Historical Site,Hard (Zero Overlap),rescue,Colosseum of Rhodes
+Copenhagen Nyhavn,Copenhagen Nyhavn,1.0,Danish,Europe,Tourist Attraction,Hard (Zero Overlap),rescue,The Little Mermaid
+Rhine Valley,Rhine Valley,1.0,German,Europe,Natural Attraction,Hard (Zero Overlap),rescue,Rhine Valley Vineyards
+Linderhof Palace,Sanssouci Palace,0.0,German,Europe,Palace,Hard (Zero Overlap),regression,Linderhof Palace
+Bodensee,Bodensee,1.0,German,Europe,Natural Attraction,Hard (Zero Overlap),rescue,Lake Constance Meersburg
+Strasbourg Cathedral,Cologne Cathedral,0.0,French,Europe,Historical Site,Hard (Zero Overlap),regression,Strasbourg Cathedral
+Kjeragbolten,Preikestolen,0.0,Norwegian,Europe,Natural Attraction,Medium (Partial Overlap),lateral_wrong,Trolltunga Cliff
+Toledo Cathedral,Santiago de Compostela,0.0,Spanish,Europe,Historical Site,Hard (Zero Overlap),regression,Toledo Cathedral
+Palma Cathedral Mallorca,Palma Cathedral Mallorca,1.0,Spanish,Europe,Historical Site,Medium (Partial Overlap),rescue,Sagrada Familia
+Amalfi Cathedral,St. Mark's Basilica,0.0,Italian,Europe,Historical Site,Hard (Zero Overlap),regression,Amalfi Cathedral
+Mesa Verde,Mesa Verde National Park,0.0,English,Americas,Historical Site,Easy (High Overlap),lateral_wrong,Navajo National Monument
+Axum Obelisks,Aksum Obelisks,0.0,Amharic,Africa,Historical Site,Hard (Zero Overlap),regression,Axum Obelisks
+Sossusvlei Dead Vlei,Sossusvlei Dead Vlei,1.0,English,Africa,Natural Attraction,Easy (High Overlap),rescue,Sossusvlei
+Luang Prabang,Luang Prabang,1.0,Lao,Asia,Tourist Attraction,Hard (Zero Overlap),rescue,Luang Prabang Tak Bat
+Trinidad Cuba,Havana Old City,0.0,Spanish,Americas,Historical Site,Medium (Partial Overlap),lateral_wrong,Pelourinho Salvador
+Kotor City Walls,Dubrovnik Old Town,0.0,Croatian,Europe,Historical Site,Hard (Zero Overlap),regression,Kotor City Walls
+Lake Bled,Lake Bled,1.0,Slovenian,Europe,Natural Attraction,Hard (Zero Overlap),rescue,Bled Island
+Old Bridge Mostar,Mostar Bridge,0.0,Bosnian,Europe,Historical Site,Hard (Zero Overlap),regression,Old Bridge Mostar
+Pergamon Acropolis,Pergamon Acropolis,1.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),rescue,Ephesus Ancient City
+Troy Schliemann,Troy Ancient City,0.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Troy
+Ani Ruins,Troy,0.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Troy Ancient City
+Patagonia Puerto Natales,Marble Caves,0.0,Spanish,Americas,Tourist Attraction,Medium (Partial Overlap),regression,Patagonia Puerto Natales
+Montevideo Old City,Colonia del Sacramento,0.0,Spanish,Americas,Historical Site,Medium (Partial Overlap),regression,Montevideo Old City
+Maasai Mara,Serengeti,0.0,Swahili,Africa,National Park,Hard (Zero Overlap),regression,Maasai Mara
+Todra Gorge,Echidna Chasm,0.0,Arabic,Africa,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Petra Siq Canyon
+Leptis Magna,Volubilis,0.0,Arabic,Africa,Historical Site,Hard (Zero Overlap),regression,Leptis Magna
+Sossusvlei Sunrise,Sossusvlei Sunrise,1.0,English,Africa,Tourist Attraction,Easy (High Overlap),rescue,Sossusvlei
+Kimberley Region,Kimberley Region,1.0,English,Oceania,Natural Attraction,Easy (High Overlap),rescue,Mitchell Falls
+Lord Howe Island,Aogashima Volcano,0.0,English,Oceania,Natural Attraction,Easy (High Overlap),lateral_wrong,Komodo Island
+Bhutan Tiger's Nest,Chopta Tungnath,0.0,Tibetan,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Changdeokgung Secret Garden
+Bhutan Punakha Dzong,Chopta Tungnath,0.0,Tibetan,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Kinkakuji
+Angkor Sunrise Reflection,Angkor Sunrise Reflection,1.0,Khmer,Asia,Tourist Attraction,Hard (Zero Overlap),rescue,Angkor Wat Sunrise
+Samarkand Registan,Samarkand Registan,1.0,Uzbek,Asia,Historical Site,Hard (Zero Overlap),rescue,Samarqand Registan
+Caucasus Kazbegi,Caucasus Kazbegi,1.0,Georgian,Europe,Natural Attraction,Hard (Zero Overlap),lateral_ok,
+Oman Wahiba Sands,Oman Wahiba Sands,1.0,Arabic,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Wadi Rum
+Orvieto Cathedral,Cappadocia Underground Cities,0.0,Italian,Europe,Historical Site,Hard (Zero Overlap),regression,Orvieto Cathedral
+Manarola Sunset,Cinque Terre,0.0,Italian,Europe,Tourist Attraction,Medium (Partial Overlap),regression,Manarola Sunset
+Erg Ubari Lakes,Lençóis Maranhenses,0.0,Arabic,Africa,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Lençóis Maranhenses Lagoons
+Larabanga Mosque,Larabanga Mosque,1.0,English,Africa,Historical Site,Medium (Partial Overlap),rescue,Djenné Great Mosque
+Vanuatu Tanna Volcano,Vanuatu Tanna Volcano,1.0,English,Asia,Natural Attraction,Easy (High Overlap),rescue,
+Bled Island,Lake Bled,0.0,English,Europe,Tourist Attraction,Easy (High Overlap),lateral_wrong,Lake Tekapo Church of the Good Shepherd
+Cartagena Sunset Cocktail,Cartagena Old City,0.0,English,Americas,Tourist Attraction,Easy (High Overlap),regression,Cartagena Sunset Cocktail
+Kharga Oasis,Siwa Oasis,0.0,English,Africa,Historical Site,Easy (High Overlap),regression,Kharga Oasis
+Luang Prabang Tak Bat,Luang Prabang,0.0,English,Asia,Tourist Attraction,Easy (High Overlap),regression,Luang Prabang Tak Bat
+Chiang Rai White Temple Interior,Chiang Rai White Temple Interior,1.0,English,Asia,Tourist Attraction,Easy (High Overlap),rescue,Chiang Rai White Temple
+Semporna Diving,Semporna Diving,1.0,English,Asia,Natural Attraction,Easy (High Overlap),rescue,Roatan Island
+Mulu Caves,Mulu Caves,1.0,English,Asia,Natural Attraction,Easy (High Overlap),rescue,Phong Nha Caves
+Tikal Jungle Hotel,Tikal Jungle Hotel,1.0,English,Americas,Tourist Attraction,Easy (High Overlap),rescue,Tikal
+Tofo Beach,Ningaloo Reef,0.0,English,Africa,Natural Attraction,Easy (High Overlap),regression,Tofo Beach
+Malindi Watamu Marine Park,Malindi Watamu Marine Park,1.0,English,Africa,Natural Attraction,Easy (High Overlap),rescue,Ningaloo Reef
+Colcord Ruins Tiwanaku,Colcord Ruins Tiwanaku,1.0,English,Americas,Historical Site,Medium (Partial Overlap),rescue,Tiahuanaco Ruins
+Fernando de Noronha Spinner Dolphins,Fernando de Noronha Spinner Dolphins,1.0,English,Americas,Natural Attraction,Medium (Partial Overlap),rescue,Fernando de Noronha
+Andaman Havelock Island,Whitsunday Islands,0.0,English,Asia,Natural Attraction,Medium (Partial Overlap),lateral_wrong,Radhanagar Beach
+Cape Comorin Kanyakumari,Cape Comorin Kanyakumari,1.0,English,Asia,Natural Attraction,Easy (High Overlap),rescue,Vivekananda Rock Memorial
+WHO Geneva,WHO Geneva,1.0,English,Europe,Research Institution,Easy (High Overlap),lateral_ok,
+Sintra Palaces,Sintra Palaces,1.0,English,Europe,Tourist Attraction,Medium (Partial Overlap),rescue,Pena Palace
+Yellow Mountains,Mount Huangshan,0.0,Mandarin,Asia,Natural Attraction,Hard (Zero Overlap),regression,Yellow Mountains
+Dunhuang Mogao Caves,Mogao Caves,0.0,Mandarin,Asia,Historical Site,Hard (Zero Overlap),regression,Dunhuang Mogao Caves
+Teotihuacan,Chichen Itza,0.0,Spanish,Americas,Historical Site,Hard (Zero Overlap),lateral_wrong,Chichen Itza El Castillo
+Havana Old City,Havana Old Town,0.0,Spanish,Americas,Historical Site,Hard (Zero Overlap),regression,Havana Old City
+Easter Island,Easter Island,1.0,Spanish,Americas,Historical Site,Hard (Zero Overlap),rescue,Easter Island Moai
+Djinguereber Mosque,Djinguereber Mosque,1.0,Arabic,Africa,Religious Site,Hard (Zero Overlap),rescue,Djenné Great Mosque
+Petra Siq Canyon,Petra,0.0,Arabic,Asia,Natural Attraction,Hard (Zero Overlap),regression,Petra Siq Canyon
+Rhine Valley Vineyards,Rhine Valley Vineyards,1.0,German,Europe,Natural Attraction,Hard (Zero Overlap),rescue,Rhine Valley
+Rothenburg Christmas Market,Rothenburg Christmas Market,1.0,German,Europe,Historical Site,Hard (Zero Overlap),rescue,Rothenburg ob der Tauber
+Douro Valley Vineyards,Douro Valley,0.0,Portuguese,Europe,Natural Attraction,Medium (Partial Overlap),regression,Douro Valley Vineyards
+Hermitage Museum,Hermitage Museum,1.0,Russian,Europe,Tourist Attraction,Hard (Zero Overlap),rescue,Winter Palace
+Valley of the Temples Agrigento,Valley of the Temples Agrigento,1.0,Italian,Europe,Historical Site,Hard (Zero Overlap),rescue,Agrigento Valley of Temples
+Ravenna Mosaics,Ravenna Mosaics,1.0,Italian,Europe,Historical Site,Hard (Zero Overlap),rescue,St. Mark's Basilica
+Ephesus Ancient City,Ephesus Ancient City,1.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),rescue,Ephesus
+Assos Athena Temple,Santorini Akrotiri,0.0,Turkish,Asia,Historical Site,Hard (Zero Overlap),regression,Assos Athena Temple
+Bisti Badlands,Bisti Badlands,1.0,English,Americas,Natural Attraction,Medium (Partial Overlap),rescue,Chiricahua National Monument
+Chaco Culture National Historical Park,Chaco Culture National Historical Park,1.0,English,Americas,Historical Site,Medium (Partial Overlap),rescue,Mesa Verde Cliff Palace
+Peggy's Cove,Peggy's Cove,1.0,English,Americas,Tourist Attraction,Easy (High Overlap),rescue,Pemaquid Point Lighthouse
+Wineglass Bay,Wineglass Bay,1.0,English,Oceania,Natural Attraction,Easy (High Overlap),rescue,Bay of Fires
+Dunnottar Castle,Dunnottar Castle,1.0,English,Europe,Historical Site,Medium (Partial Overlap),rescue,Eilean Donan Castle
+Tallgrass Prairie Preserve,Grasslands National Park,0.0,English,Americas,Natural Attraction,Medium (Partial Overlap),regression,Tallgrass Prairie Preserve
+Silver Falls State Park,Silver Falls State Park,1.0,English,Americas,Natural Attraction,Easy (High Overlap),rescue,Oneonta Gorge
+Cedar Breaks National Monument,Bryce Canyon,0.0,English,Americas,Natural Attraction,Easy (High Overlap),regression,Cedar Breaks National Monument
+Castle Stalker,Eilean Donan Castle,0.0,English,Europe,Monument,Easy (High Overlap),regression,Castle Stalker
+Mount Field National Park,Mount Field National Park,1.0,English,Oceania,Natural Attraction,Easy (High Overlap),rescue,Daintree Rainforest
+Black Sand Basin,Rotorua Wai-O-Tapu,0.0,English,Oceania,Natural Attraction,Easy (High Overlap),regression,Black Sand Basin
+Katherine Gorge,Katherine Gorge,1.0,English,Oceania,Natural Attraction,Medium (Partial Overlap),lateral_ok,
+Cape Perpetua,Cape Perpetua,1.0,English,Americas,Natural Attraction,Easy (High Overlap),rescue,Thor's Well
+Lost Sea Adventure,Mammoth Cave,0.0,English,Americas,Natural Attraction,Easy (High Overlap),regression,Lost Sea Adventure
+Bandelier Cliff Dwellings,Bandelier Cliff Dwellings,1.0,English,Americas,Historical Site,Medium (Partial Overlap),rescue,Mesa Verde National Park
+Chimney Rock Colorado,Mesa Verde,0.0,English,Americas,Historical Site,Easy (High Overlap),regression,Chimney Rock Colorado
+Blasket Islands,Blasket Islands,1.0,English,Europe,Natural Attraction,Easy (High Overlap),rescue,Aran Islands
+Castle Campbell,Dunnottar Castle,0.0,English,Europe,Monument,Easy (High Overlap),regression,Castle Campbell
+Mandu Fort City,Mandu Fort City,1.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),rescue,Mandu Fort
+Kumbhalgarh Fort,Kumbhalgarh Fort,1.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),rescue,Great Wall of China
+Maluti Temples,Bishnupur Terracotta Temples,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Maluti Temples
+Madai Caves,Ajanta Caves,0.0,Malayalam,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Saspol Caves
+Saspol Caves,Phugtal Monastery,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Saspol Caves
+Kaas Pathar,Kaas Pathar,1.0,Marathi,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Kaas Plateau
+Champaner Archaeological Park,Champaner Archaeological Park,1.0,Gujarati,Asia,Historical Site,Hard (Zero Overlap),rescue,Champaner-Pavagadh Archaeological Park
+Meteora Monasteries,Meteora,0.0,Greek,Europe,Historical Site,Hard (Zero Overlap),regression,Meteora Monasteries
+Mogao Caves,Dunhuang Mogao Caves,0.0,Chinese,Asia,Historical Site,Hard (Zero Overlap),regression,Mogao Caves
+Raja Ampat Islands,Raja Ampat Islands,1.0,Indonesian,Asia,Natural Attraction,Medium (Partial Overlap),rescue,Raja Ampat
+Kotor Old Town,Kotor,0.0,Montenegrin,Europe,Historical Site,Hard (Zero Overlap),lateral_wrong,Kotor City Walls
+Samarqand Registan,Samarkand Registan,0.0,Uzbek,Asia,Historical Site,Hard (Zero Overlap),regression,Samarqand Registan
+Trolltunga Cliff,Trolltunga Cliff,1.0,Norwegian,Europe,Natural Attraction,Hard (Zero Overlap),rescue,Trolltunga
+Petra Monastery Trail,Petra,0.0,Arabic,Asia,Historical Site,Hard (Zero Overlap),regression,Petra Monastery Trail
+Ta Prohm Jungle Temple,Ta Prohm Jungle Temple,1.0,Khmer,Asia,Historical Site,Hard (Zero Overlap),rescue,Ta Prohm
+Bull Temple,Lepakshi Temple,0.0,Kannada,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Mahakaleshwar Temple
+Haft Gumbaz,Haft Gumbaz,1.0,Kannada,Asia,Monument,Hard (Zero Overlap),rescue,Gol Gumbaz
+Elephanta Island Ferry Terminal,Patagonia Puerto Natales,0.0,Marathi,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Grand Canal
+Colaba Causeway,Patwon Ki Haveli,0.0,Marathi,Asia,Monument,Hard (Zero Overlap),lateral_wrong,Chandni Chowk
+Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,1.0,Marathi,Asia,Monument,Hard (Zero Overlap),rescue,Indian Museum
+Chand Minar,Charminar,0.0,Marathi,Asia,Monument,Hard (Zero Overlap),regression,Chand Minar
+Achabal Garden,Achabal Garden,1.0,Urdu,Asia,Natural Attraction,Hard (Zero Overlap),rescue,Shalimar Bagh
+Verinag Garden,Shalimar Bagh,0.0,Urdu,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Achabal Garden
+Salar Jung Museum,Louvre,0.0,Telugu,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Louvre Museum
+Chandni Chowk,Chandni Chowk,1.0,Hindi,Asia,Tourist Attraction,Hard (Zero Overlap),rescue,Hawa Mahal
+Nandankanan Zoological Park,Nandankanan Zoological Park,1.0,Odia,Asia,Tourist Attraction,Hard (Zero Overlap),rescue,Arignar Anna Zoological Park
+Karni Mata Temple,Kamakhya Temple,0.0,Hindi,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Guruvayur Temple
+Rampuria Havelis,Patwon Ki Haveli,0.0,Hindi,Asia,Palace,Hard (Zero Overlap),regression,Rampuria Havelis
+Don Bosco Museum,Rani Ki Vav,0.0,Khasi,Asia,Tourist Attraction,Hard (Zero Overlap),lateral_wrong,Jongmyo Shrine
+Umiam Lake,Dingle Peninsula,0.0,Khasi,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Hemkund Sahib
+Sendra Island,Deekshabhoomi,0.0,Meitei,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Rani Ki Vav
+Moorish Castle,Chitradurga Fort,0.0,English,Europe,Historical Site,Easy (High Overlap),regression,Moorish Castle
+Piazza di Spagna,Spanish Steps,0.0,English,Europe,Tourist Attraction,Easy (High Overlap),regression,Piazza di Spagna
+Ivanhoe Crossing,Serengeti-Masai Mara Ecosystem,0.0,English,Oceania,Natural Attraction,Easy (High Overlap),regression,Ivanhoe Crossing
+Theodore Roosevelt National Park,Badlands National Park,0.0,English,Americas,Natural Attraction,Easy (High Overlap),regression,Theodore Roosevelt National Park
+Makoshika State Park,Badlands National Park,0.0,English,Americas,Natural Attraction,Easy (High Overlap),regression,Makoshika State Park
+Cherohala Skyway,Cherohala Skyway,1.0,English,Americas,Natural Attraction,Easy (High Overlap),rescue,Pamir Highway
+Santa Fe,Taos Pueblo,0.0,English,Americas,Historical Site,Easy (High Overlap),regression,Santa Fe
+Ohiopyle State Park,Ohiopyle State Park,1.0,English,Americas,Natural Attraction,Medium (Partial Overlap),rescue,Mitchell Falls
+Kentuck Knob,Kentuck Knob,1.0,English,Americas,Monument,Easy (High Overlap),rescue,Fallingwater
+Sisupalgarh Fortified City,Polonnaruwa Ancient City,0.0,Odia,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Mandu Fort
+Uparkot Fort,Chitradurga Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Gingee Fort
+Vantawng Falls,Pangong Lake,0.0,Mizo,Asia,Natural Attraction,Hard (Zero Overlap),lateral_wrong,Chiang Mai Night Bazaar
+Satkosia Gorge,Windjana Gorge,0.0,Odia,Asia,Natural Attraction,Hard (Zero Overlap),regression,Satkosia Gorge
+Krem Liat Prah Cave,Krem Liat Prah Cave,1.0,Khasi,Asia,Historical Site,Hard (Zero Overlap),rescue,Karni Mata Temple
+Mawphlang Sacred Grove,Medora Musical,0.0,Khasi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Chini Mahal
+Akhnoor Fort,Chandragiri Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Akhnoor Fort
+Jahaz Mahal,Jal Mahal,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),regression,Jahaz Mahal
+Taragarh Fort,Chitradurga Fort,0.0,Hindi,Asia,Historical Site,Hard (Zero Overlap),lateral_wrong,Visapur Fort
+Ramappa Temple Tank Complex,Patan Rani ki Vav,0.0,Kannada,Asia,Religious Site,Hard (Zero Overlap),lateral_wrong,Rani Ki Vav
+Padmanabhapuram Palace,Padmanabhapuram Palace,1.0,Malayalam,Asia,Palace,Hard (Zero Overlap),rescue,Chettinad Palace

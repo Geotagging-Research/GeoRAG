@@ -1,0 +1,29 @@
+# Packages installed by Cell 1 of the original pipeline (src/georag/setup_env.py),
+# plus those used by scripts/posthoc and scripts/coord_validation.py.
+# Python 3.11; PyTorch with CUDA 11.8 installed separately (see environment.yml).
+sentence-transformers
+transformers>=4.41,<5
+accelerate
+bitsandbytes
+spacy
+rapidfuzz
+langdetect
+tqdm
+requests
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+rank_bm25
+statsmodels
+FlagEmbedding
+huggingface_hub>=0.30,<1.0
+SPARQLWrapper
+geopy
+faiss-cpu
+psutil
+pycountry
+pytest
+setuptools<81                 # Cell 36B imports pkg_resources

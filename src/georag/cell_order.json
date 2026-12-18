@@ -1,0 +1,350 @@
+[
+ {
+  "cell": "header",
+  "file": "src/georag/setup_env.py",
+  "first_line": 1,
+  "last_line": 62
+ },
+ {
+  "cell": "0",
+  "file": "src/georag/setup_env.py",
+  "first_line": 63,
+  "last_line": 125
+ },
+ {
+  "cell": "0B",
+  "file": "src/georag/setup_env.py",
+  "first_line": 126,
+  "last_line": 204
+ },
+ {
+  "cell": "1",
+  "file": "src/georag/setup_env.py",
+  "first_line": 205,
+  "last_line": 412
+ },
+ {
+  "cell": "2",
+  "file": "src/georag/config.py",
+  "first_line": 413,
+  "last_line": 529
+ },
+ {
+  "cell": "3",
+  "file": "src/georag/data.py",
+  "first_line": 530,
+  "last_line": 606
+ },
+ {
+  "cell": "4",
+  "file": "src/georag/data.py",
+  "first_line": 607,
+  "last_line": 685
+ },
+ {
+  "cell": "5",
+  "file": "src/georag/data.py",
+  "first_line": 686,
+  "last_line": 751
+ },
+ {
+  "cell": "6",
+  "file": "src/georag/query_analysis.py",
+  "first_line": 752,
+  "last_line": 800
+ },
+ {
+  "cell": "7",
+  "file": "src/georag/retrieval.py",
+  "first_line": 801,
+  "last_line": 907
+ },
+ {
+  "cell": "7R",
+  "file": "src/georag/reranking.py",
+  "first_line": 908,
+  "last_line": 920
+ },
+ {
+  "cell": "8",
+  "file": "src/georag/retrieval.py",
+  "first_line": 921,
+  "last_line": 974
+ },
+ {
+  "cell": "8B",
+  "file": "src/georag/retrieval.py",
+  "first_line": 975,
+  "last_line": 1051
+ },
+ {
+  "cell": "8C",
+  "file": "src/georag/retrieval.py",
+  "first_line": 1052,
+  "last_line": 1134
+ },
+ {
+  "cell": "9",
+  "file": "src/georag/reranking.py",
+  "first_line": 1135,
+  "last_line": 1158
+ },
+ {
+  "cell": "10",
+  "file": "src/georag/augmentation.py",
+  "first_line": 1159,
+  "last_line": 1341
+ },
+ {
+  "cell": "11",
+  "file": "src/georag/generation.py",
+  "first_line": 1342,
+  "last_line": 1453
+ },
+ {
+  "cell": "12",
+  "file": "src/georag/generation.py",
+  "first_line": 1454,
+  "last_line": 1548
+ },
+ {
+  "cell": "13",
+  "file": "src/georag/coordinate_verification.py",
+  "first_line": 1549,
+  "last_line": 1773
+ },
+ {
+  "cell": "13C",
+  "file": "src/georag/disambiguation.py",
+  "first_line": 1774,
+  "last_line": 2261
+ },
+ {
+  "cell": "13D",
+  "file": "src/georag/coordinate_verification.py",
+  "first_line": 2262,
+  "last_line": 2501
+ },
+ {
+  "cell": "14",
+  "file": "src/georag/evaluation.py",
+  "first_line": 2502,
+  "last_line": 2550
+ },
+ {
+  "cell": "15",
+  "file": "src/georag/retrieval.py",
+  "first_line": 2551,
+  "last_line": 2605
+ },
+ {
+  "cell": "15B",
+  "file": "src/georag/reranking.py",
+  "first_line": 2606,
+  "last_line": 2616
+ },
+ {
+  "cell": "15C",
+  "file": "src/georag/retrieval.py",
+  "first_line": 2617,
+  "last_line": 2649
+ },
+ {
+  "cell": "15R",
+  "file": "src/georag/pipeline.py",
+  "first_line": 2650,
+  "last_line": 2754
+ },
+ {
+  "cell": "16",
+  "file": "src/georag/pipeline.py",
+  "first_line": 2755,
+  "last_line": 2945
+ },
+ {
+  "cell": "16B",
+  "file": "src/georag/pipeline.py",
+  "first_line": 2946,
+  "last_line": 3125
+ },
+ {
+  "cell": "17",
+  "file": "src/georag/pipeline.py",
+  "first_line": 3126,
+  "last_line": 3334
+ },
+ {
+  "cell": "8R",
+  "file": "src/georag/retrieval.py",
+  "first_line": 3335,
+  "last_line": 3494
+ },
+ {
+  "cell": "17M",
+  "file": "src/georag/pipeline.py",
+  "first_line": 3495,
+  "last_line": 3575
+ },
+ {
+  "cell": "18",
+  "file": "src/georag/pipeline.py",
+  "first_line": 3576,
+  "last_line": 4134
+ },
+ {
+  "cell": "18E",
+  "file": "src/georag/pipeline.py",
+  "first_line": 4135,
+  "last_line": 4286
+ },
+ {
+  "cell": "19",
+  "file": "src/georag/pipeline.py",
+  "first_line": 4287,
+  "last_line": 4398
+ },
+ {
+  "cell": "20",
+  "file": "scripts/statistical_analysis.py",
+  "first_line": 4399,
+  "last_line": 4464
+ },
+ {
+  "cell": "21",
+  "file": "scripts/reproduce_tables.py",
+  "first_line": 4465,
+  "last_line": 4514
+ },
+ {
+  "cell": "22",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4515,
+  "last_line": 4562
+ },
+ {
+  "cell": "23",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4563,
+  "last_line": 4607
+ },
+ {
+  "cell": "24",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4608,
+  "last_line": 4656
+ },
+ {
+  "cell": "25",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4657,
+  "last_line": 4704
+ },
+ {
+  "cell": "26",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4705,
+  "last_line": 4750
+ },
+ {
+  "cell": "27",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4751,
+  "last_line": 4801
+ },
+ {
+  "cell": "28",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4802,
+  "last_line": 4852
+ },
+ {
+  "cell": "29",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 4853,
+  "last_line": 4903
+ },
+ {
+  "cell": "30",
+  "file": "scripts/reproduce_tables.py",
+  "first_line": 4904,
+  "last_line": 4998
+ },
+ {
+  "cell": "31",
+  "file": "scripts/export_results.py",
+  "first_line": 4999,
+  "last_line": 5037
+ },
+ {
+  "cell": "32",
+  "file": "src/georag/pipeline.py",
+  "first_line": 5038,
+  "last_line": 5205
+ },
+ {
+  "cell": "33",
+  "file": "scripts/reproduce_tables.py",
+  "first_line": 5206,
+  "last_line": 5294
+ },
+ {
+  "cell": "34",
+  "file": "src/georag/pipeline.py",
+  "first_line": 5295,
+  "last_line": 5383
+ },
+ {
+  "cell": "35",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 5384,
+  "last_line": 5500
+ },
+ {
+  "cell": "35B",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 5501,
+  "last_line": 5664
+ },
+ {
+  "cell": "35C",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 5665,
+  "last_line": 5880
+ },
+ {
+  "cell": "35D",
+  "file": "src/georag/evaluation.py",
+  "first_line": 5881,
+  "last_line": 6121
+ },
+ {
+  "cell": "35E",
+  "file": "src/georag/evaluation.py",
+  "first_line": 6122,
+  "last_line": 6381
+ },
+ {
+  "cell": "35F",
+  "file": "src/georag/evaluation.py",
+  "first_line": 6382,
+  "last_line": 6697
+ },
+ {
+  "cell": "36",
+  "file": "scripts/reproduce_figures.py",
+  "first_line": 6698,
+  "last_line": 6805
+ },
+ {
+  "cell": "36B",
+  "file": "scripts/export_results.py",
+  "first_line": 6806,
+  "last_line": 6914
+ },
+ {
+  "cell": "37",
+  "file": "scripts/export_results.py",
+  "first_line": 6915,
+  "last_line": 7065
+ }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+GeoRAG_v5_outputs/
+checkpoints/
+*.log
+.env
+.DS_Store

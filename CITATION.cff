@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or the GeoQueryCA benchmark, please cite it as below."
+title: "GeoRAG-CA: Retrieval-Augmented Geographic Entity Resolution and Geotagging"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/Geotagging-Research/GeoRAG-CA"
+authors:
+  - family-names: Sahoo
+    given-names: Madhusmita
+    affiliation: "Manipal Institute of Technology, Manipal Academy of Higher Education, India"
+    email: madhusmita.mitmpl2023@learner.manipal.edu
+  - family-names: "M"
+    given-names: Ramakrishna
+    affiliation: "Manipal Institute of Technology, Manipal Academy of Higher Education, India"
+    email: ramakrishna.m@manipal.edu
+  - family-names: Banerjee
+    given-names: Tanvi
+    affiliation: "Department of Computer Science and Engineering, Wright State University, USA"
+    email: tanvi.banerjee@wright.edu
+keywords:
+  - geotagging
+  - geographic information retrieval
+  - retrieval-augmented generation
+  - multilingual retrieval
+  - low-resource languages
+preferred-citation:
+  type: article
+  title: "GeoRAG: Retrieval-Augmented Geographic Entity Resolution and Geotagging for Context-Aware Multilingual Queries Across Language Resource Levels"
+  authors:
+    - family-names: Sahoo
+      given-names: Madhusmita
+    - family-names: "M"
+      given-names: Ramakrishna
+    - family-names: Banerjee
+      given-names: Tanvi
+  status: submitted
+  year: 2026

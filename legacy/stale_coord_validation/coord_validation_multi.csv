@@ -1,0 +1,1908 @@
+Monument,status,dist_km
+Golden Temple,no_wikidata_entity,
+Charminar,resolved,0.033155470279993146
+Mysore Palace,resolved,0.13750444656660815
+Gateway of India,resolved,0.01214146901724006
+Taj Mahal,resolved,0.027456043471313203
+Brihadeeswarar Temple,no_wikidata_entity,
+Red Fort,resolved,0.08696713158161513
+India Gate,resolved,0.016548335415390775
+Meenakshi Temple,resolved,0.043365901691964304
+Sun Temple,name_collision_only,1304.1504523727165
+Hawa Mahal,resolved,0.01341459681753847
+Hampi,resolved,0.21447219178626872
+Qutub Minar,no_wikidata_entity,
+Konark Sun Temple,resolved,0.0170699638552636
+Akshardham Temple,no_wikidata_entity,
+Lodhi Garden,no_wikidata_entity,
+Rastrapati Bhavan,no_wikidata_entity,
+National War Memorial,resolved,1.2564742536359361
+Hauz Khas,resolved,0.8282160519556981
+Teen Murti Bhavan,resolved,1.1026249877357115
+Rastrapati Nilayam,no_wikidata_entity,
+Chowmahalla Palace,resolved,0.9861130752040305
+Falaknuma Palace,resolved,0.54159072078794
+Birla Mandir,name_collision_only,1006.4770698006796
+Statue of Unity,resolved,0.02563567671987421
+Lakshmi Vilas Palace,no_wikidata_entity,
+Kirti Mandir,no_wikidata_entity,
+Dholavira Archaeological Site,no_wikidata_entity,
+Jal Mahal,resolved,0.9272980387013872
+Taragarh Fort,resolved,0.567592514343213
+Bada Bagh,no_wikidata_entity,
+Neemrana Fort Palace,no_wikidata_entity,
+Sheesh Mahal Patiala,no_wikidata_entity,
+Anandpur Sahib,resolved,1.9784118815765064
+Virasat-e-Khalsa,resolved,1.8516852984816121
+Kurukshetra Brahma Sarovar,no_wikidata_entity,
+Rock Garden,name_collision_only,3814.819700884796
+Kalka Shimla Railway,no_wikidata_entity,
+Hemkund Sahib,no_wikidata_entity,
+Triveni Sangam,no_wikidata_entity,
+Kashi Vishwanath Temple,resolved,0.7364743713989729
+Sarnath Stupa,no_wikidata_entity,
+Chunar Fort,resolved,2.4138760608999275
+Ram Janmabhoomi,resolved,0.014078409121516257
+Kushinagar Mahaparinirvana Temple,no_wikidata_entity,
+Deekshabhoomi,resolved,0.47725637151028616
+Siddhivinayak Temple,no_wikidata_entity,
+Haji Ali Dargah,resolved,1.5803463105433455
+Pratapgad Fort,no_wikidata_entity,
+Lohagad Fort,no_wikidata_entity,
+Visapur Fort,resolved,1.0861442497900229
+Gateway of Ratnagiri,no_wikidata_entity,
+Torna Fort,resolved,0.5935111342275589
+Mahakaleshwar Temple,no_wikidata_entity,
+Udayagiri Caves,no_wikidata_entity,
+Omkareshwar,no_wikidata_entity,
+Bhojeshwar Temple,resolved,2.0414798501511937
+Raipur Mahant Ghasidas Museum,no_wikidata_entity,
+Sirpur Archaeological Site,no_wikidata_entity,
+Danteshwari Temple,resolved,28.146161708953006
+Jagannathpur Temple,no_wikidata_entity,
+Patna Sahib Gurudwara,no_wikidata_entity,
+Venu Vana,no_wikidata_entity,
+Kesaria Stupa,no_wikidata_entity,
+Barabar Caves,resolved,1.1745928064731461
+Bishnupur Terracotta Temples,no_wikidata_entity,
+Indian Museum,resolved,1.3438515307495233
+Mayapur ISKCON Temple,no_wikidata_entity,
+Kamakhya Temple,resolved,1.6256963221733356
+Umananda Temple,resolved,1.267945989016124
+Sivasagar Rang Ghar,no_wikidata_entity,
+Ujjayanta Palace,resolved,2.073986245154935
+Neermahal Palace,no_wikidata_entity,
+Unakoti Rock Carvings,no_wikidata_entity,
+Kangla Fort,resolved,0.8366425929573795
+Kohima War Cemetery,resolved,0.9129385586093253
+Itanagar Fort,no_wikidata_entity,
+Bomdila Monastery,resolved,1.8676747410088483
+Rumtek Monastery,resolved,0.73207639462815
+Rabdentse Ruins,no_wikidata_entity,
+Jagannath Ballav Math,no_wikidata_entity,
+Jagannath Temple,resolved,0.116195958952101
+Udayagiri and Khandagiri Caves,resolved,3.000449646247709
+Dhauli Shanti Stupa,no_wikidata_entity,
+Lingaraj Temple,no_wikidata_entity,
+Hirakud Dam,resolved,0.2530837818857894
+Belum Caves,resolved,1.1686231653908348
+Borra Caves,resolved,0.7083394771974032
+Lepakshi Temple,no_wikidata_entity,
+Tirumala Tirupati Temple,no_wikidata_entity,
+Amaravati Stupa,no_wikidata_entity,
+Basara Saraswati Temple,no_wikidata_entity,
+Thousand Pillar Temple,resolved,0.1714797024395227
+Bidar Fort,resolved,2.069010076446025
+Badami Cave Temples,no_wikidata_entity,
+Aihole Temples,no_wikidata_entity,
+Pattadakal Monuments,no_wikidata_entity,
+Murudeshwar Temple,no_wikidata_entity,
+Udupi Sri Krishna Temple,no_wikidata_entity,
+Chennakesava Temple Belur,no_wikidata_entity,
+Halebidu Hoysaleswara Temple,no_wikidata_entity,
+Sravanabelagola,no_wikidata_entity,
+DakshinaChitra Museum,no_wikidata_entity,
+Chettinad Palace,no_wikidata_entity,
+Vivekananda Rock Memorial,resolved,0.011061127831561188
+Chidambaram Nataraja Temple,no_wikidata_entity,
+Airavatesvara Temple,resolved,0.4557818992888266
+Guruvayur Temple,resolved,0.47217577862583204
+Edakkal Caves,resolved,2.2506200274553563
+Sabarimala Temple,no_wikidata_entity,
+Hill Palace Museum,no_wikidata_entity,
+Reis Magos Fort,no_wikidata_entity,
+Arvalem Caves,resolved,8.7354623764612
+Daman Fort,no_wikidata_entity,
+INS Kurusura Submarine Museum,no_wikidata_entity,
+Cellular Museum Ross Island,no_wikidata_entity,
+Vaishno Devi Temple,resolved,1.050444845201578
+Hemis Monastery,resolved,10.637874956379017
+Thiksey Monastery,no_wikidata_entity,
+Lamayuru Monastery,resolved,1.0198076735102313
+Kargil War Memorial,resolved,4.880822333523577
+Hussain Sagar Lake,no_wikidata_entity,
+Kankaria Lake,resolved,1.4122203714006698
+Pinjore Gardens,no_wikidata_entity,
+Surajkund,resolved,1.1165879692620664
+Sukhna Lake,resolved,1.2956812629348615
+Great Himalayan National Park,resolved,43.3614225649369
+Dharamshala Cricket Stadium,no_wikidata_entity,
+McLeod Ganj,resolved,0.5175680495420414
+Parashar Lake,no_wikidata_entity,
+Binsar Wildlife Sanctuary,resolved,31.63350958102271
+Nanda Devi National Park,resolved,34.98253132942464
+Rishikesh Ganga Ghats,no_wikidata_entity,
+Rajaji National Park,resolved,24.481695778071234
+Karnala Bird Sanctuary,resolved,2.4694709912476616
+Patalpani Falls,no_wikidata_entity,
+Chitrakote Falls,no_wikidata_entity,
+Kanger Valley National Park,no_wikidata_entity,
+Parasnath Hills,no_wikidata_entity,
+Hundru Falls,resolved,8.236252572399556
+Betla National Park,resolved,1.6891787931523645
+Netarhat Hills,no_wikidata_entity,
+Rajgir Hot Springs,no_wikidata_entity,
+Kalimpong Hills,no_wikidata_entity,
+Buxa Tiger Reserve,resolved,7.530468686013049
+Pobitora Wildlife Sanctuary,resolved,2.7249733850259616
+Manas National Park,resolved,7.815200100389239
+Shillong Peak,no_wikidata_entity,
+Mawlynnong Village,no_wikidata_entity,
+Elephant Falls,resolved,3.4974802862890138
+Balpakram National Park,resolved,26.79156090746345
+Ima Keithel Market,no_wikidata_entity,
+Keibul Lamjao National Park,resolved,7.445492865008419
+Japfu Peak,no_wikidata_entity,
+Mechuka Valley,no_wikidata_entity,
+Pelling Skywalk,no_wikidata_entity,
+Simlipal National Park,resolved,22.55869381477106
+Araku Valley,resolved,1.8495110497893412
+Nagarjuna Sagar Dam,resolved,0.9210024397895568
+Nandi Hills,resolved,1.6065478536306588
+Shivanasamudra Falls,resolved,0.7347917935981763
+Sakleshpur Hills,no_wikidata_entity,
+Talakaveri,resolved,2.5489561544033985
+Bannerghatta National Park,resolved,0.9682452020002511
+Arignar Anna Zoological Park,resolved,1.721970109128817
+Courtallam Falls,no_wikidata_entity,
+Yelagiri Hills,no_wikidata_entity,
+Pichavaram Mangrove Forest,no_wikidata_entity,
+Bekal Beach,no_wikidata_entity,
+Parambikulam Tiger Reserve,resolved,10.025963437958897
+Ashtamudi Lake,resolved,0.9601296986627568
+Thenmala Ecotourism,no_wikidata_entity,
+Fort Kochi Beach,no_wikidata_entity,
+Salim Ali Bird Sanctuary,no_wikidata_entity,
+Butterfly Beach,name_collision_only,4245.146011529848
+Neil Island Beaches,no_wikidata_entity,
+Mount Harriet National Park,no_wikidata_entity,
+Indira Gandhi Memorial Tulip Garden,resolved,1.5355519626295209
+Shalimar Bagh,resolved,3.251873123288677
+Patnitop,resolved,4.834193007623049
+Nalanda University,resolved,14.769780720056563
+Visva Bharati University,no_wikidata_entity,
+Cotton University,resolved,0.4712951104460059
+Central University of Rajasthan,resolved,34.0682687540796
+Mahatma Gandhi Kashi Vidyapith,no_wikidata_entity,
+Dr. B. R. Ambedkar University,no_wikidata_entity,
+Veer Narmad South Gujarat University,resolved,3.05369757994856
+Central University of Karnataka,resolved,20.41423516186049
+Kerala Kalamandalam,resolved,0.7995293091501625
+Sri Venkateswara University,resolved,0.3743618374978728
+Andhra University,resolved,0.8457413724634393
+Birla Institute of Technology Mesra,no_wikidata_entity,
+IIT Jodhpur,no_wikidata_entity,
+IIT Patna,no_wikidata_entity,
+IIT Ropar,no_wikidata_entity,
+IISER Pune,no_wikidata_entity,
+IISER Kolkata,no_wikidata_entity,
+National Institute of Design Ahmedabad,no_wikidata_entity,
+XLRI Jamshedpur,no_wikidata_entity,
+ISB Hyderabad,no_wikidata_entity,
+Kumbh Mela,no_wikidata_entity,
+Hornbill Festival,no_wikidata_entity,
+Pushkar Camel Fair,no_wikidata_entity,
+Thrissur Pooram,no_wikidata_entity,
+Mysuru Dasara Festival,no_wikidata_entity,
+Durga Puja Carnival,no_wikidata_entity,
+Rath Yatra Puri,no_wikidata_entity,
+International Kite Festival Ahmedabad,no_wikidata_entity,
+Losar Festival,no_wikidata_entity,
+Bihu Festival Grounds,no_wikidata_entity,
+Goa Carnival,no_wikidata_entity,
+Onam Festival,no_wikidata_entity,
+Hemis Festival,no_wikidata_entity,
+Surajkund Crafts Mela,no_wikidata_entity,
+Statue Circle,no_wikidata_entity,
+Lotus Temple,resolved,0.9280187016974839
+Jama Masjid,name_collision_only,180.87278307864432
+Golconda Fort,resolved,0.5422235098855472
+Chhatrapati Shivaji Terminus,no_wikidata_entity,
+Ajanta Caves,resolved,0.05003866327432087
+Ellora Caves,resolved,3.695060027264127e-05
+Elephanta Caves,resolved,1.1458278524737238
+Sanchi Stupa,no_wikidata_entity,
+Khajuraho Temples,no_wikidata_entity,
+Victoria Memorial,resolved,0.86758861952628
+Howrah Bridge,resolved,0.42225373455198395
+Dakshineswar Kali Temple,resolved,0.6868436009976169
+Belur Math,resolved,1.7889796074247137
+Humayun’s Tomb,no_wikidata_entity,
+Amer Fort,no_wikidata_entity,
+City Palace,resolved,0.4580200523782859
+Jantar Mantar,resolved,2.4709993406223093e-05
+Nahargarh Fort,resolved,0.4318126208362979
+Mehrangarh Fort,resolved,1.4335906074245608
+Umaid Bhawan Palace,resolved,0.7712396756153919
+Junagarh Fort,resolved,1.5505078695746168
+Chittorgarh Fort,resolved,0.7885964903024755
+Kumbhalgarh Fort,no_wikidata_entity,
+Ranthambore Fort,resolved,1.6592624407274628
+Lake Palace,resolved,0.3011733907508678
+Fateh Prakash Palace,no_wikidata_entity,
+Sinhagad Fort,no_wikidata_entity,
+Raigad Fort,resolved,1.2211876161842896
+Shaniwar Wada,resolved,0.5629096320157254
+Bibi Ka Maqbara,resolved,0.3102733424130914
+Virupaksha Temple,resolved,0.3858769076228063
+Gol Gumbaz,resolved,0.8966366252073518
+Shore Temple,resolved,1.6343800133097588
+Rameswaram Temple,no_wikidata_entity,
+Padmanabhaswamy Temple,resolved,0.18332216402255072
+Mattancherry Palace,resolved,0.7836794441667039
+Cellular Jail,resolved,0.8288176285318903
+Mahabodhi Temple,resolved,0.26813567077606126
+Vikramshila Ruins,no_wikidata_entity,
+Jallianwala Bagh,resolved,0.15555366890516548
+Wagah Border,no_wikidata_entity,
+Fatehpur Sikri,resolved,0.45378196560762113
+Bara Imambara,resolved,0.656717410399315
+Rumi Darwaza,resolved,0.3137584586974242
+Jhansi Fort,resolved,0.5875757930306098
+Agra Fort,resolved,0.01795704625652433
+Buland Darwaza,no_wikidata_entity,
+Sher Shah Suri Tomb,no_wikidata_entity,
+Kangra Fort,no_wikidata_entity,
+Jaisalmer Fort,resolved,0.9517125444410848
+Patwon Ki Haveli,no_wikidata_entity,
+Salim Singh Ki Haveli,no_wikidata_entity,
+Safdarjung Tomb,no_wikidata_entity,
+Purana Qila,resolved,0.1489714558711483
+Tughlaqabad Fort,resolved,1.412722951636394
+Adalaj Stepwell,resolved,0.5617935869936802
+Rani Ki Vav,no_wikidata_entity,
+Champaner-Pavagadh Archaeological Park,resolved,1.446149678306769
+Sabarmati Ashram,resolved,1.090339727931047
+Dwarkadhish Temple,no_wikidata_entity,
+Somnath Temple,name_collision_only,490.9797223902597
+Modhera Sun Temple,no_wikidata_entity,
+Daulatabad Fort,resolved,1.351172795722018
+Murud-Janjira Fort,no_wikidata_entity,
+Bhimbetka Rock Shelters,no_wikidata_entity,
+Gwalior Fort,resolved,0.7020489957690629
+Orchha Fort Complex,no_wikidata_entity,
+Mandu Fort,no_wikidata_entity,
+Cooch Behar Palace,resolved,0.7238032229597685
+Hazarduari Palace,resolved,0.8711296293350783
+St. Francis Church,resolved,1.2532246759052132
+Basilica of Bom Jesus,resolved,0.31680364828758184
+Se Cathedral,resolved,0.49581739168616956
+Chapora Fort,resolved,0.46429396599191697
+Aguada Fort,no_wikidata_entity,
+Chandragiri Fort,resolved,2.8957011455818247
+Rock Fort Temple,no_wikidata_entity,
+Gingee Fort,resolved,1.692861910410329
+Vellore Fort,resolved,0.9713038961979275
+Thirumalai Nayakkar Palace,no_wikidata_entity,
+Warangal Fort,resolved,2.448298477068363
+Ramappa Temple,resolved,0.1368241237039892
+Dal Lake,resolved,1.3528276879125065
+Pangong Lake,no_wikidata_entity,
+Nubra Valley,resolved,5.6750436610072255
+Magnetic Hill,resolved,18.502513646745065
+Zanskar Valley,no_wikidata_entity,
+Gulmarg,resolved,1.1396451376291066
+Pahalgam,resolved,2.110349588519082
+Sonamarg,resolved,0.7915977193631512
+Betaab Valley,resolved,2.9181006845113155
+Rohtang Pass,resolved,0.8430847962644836
+Solang Valley,resolved,1.0700057393898519
+Spiti Valley,resolved,5.1394645794859635
+Kullu Valley,resolved,1.2417453836541288
+Manali,resolved,0.9880709465591492
+Shimla Ridge,no_wikidata_entity,
+Kufri,resolved,1.853288402252489
+Chail,resolved,1.2907136529495522
+Valley of Flowers,resolved,0.7938054575007952
+Nainital Lake,resolved,0.5903048982013767
+Kedarnath Valley,no_wikidata_entity,
+Badrinath,resolved,0.33660774758090034
+Auli,resolved,2.3505244759645145
+Jim Corbett National Park,resolved,16.23199914272146
+Mussoorie Hills,no_wikidata_entity,
+Tehri Lake,no_wikidata_entity,
+Sundarbans National Park,resolved,26.394960593885035
+Darjeeling Hills,no_wikidata_entity,
+Tiger Hill,name_collision_only,3162.922397863984
+Mirik Lake,resolved,0.8568641926557653
+Dooars Forest,no_wikidata_entity,
+Kaziranga National Park,resolved,11.242237254156517
+Majuli Island,no_wikidata_entity,
+Haflong Hills,no_wikidata_entity,
+Nohkalikai Falls,resolved,0.7629084395648559
+Cherrapunji,resolved,0.7722063607377868
+Living Root Bridges,no_wikidata_entity,
+Dawki River,no_wikidata_entity,
+Loktak Lake,resolved,1.685681915011616
+Dzukou Valley,no_wikidata_entity,
+Tawang Valley,no_wikidata_entity,
+Sela Pass,resolved,0.894464449478681
+Ziro Valley,no_wikidata_entity,
+Namdapha National Park,resolved,29.28682117290783
+Tsomgo Lake,no_wikidata_entity,
+Yumthang Valley,resolved,1.7143700001402078
+Nathula Pass,no_wikidata_entity,
+Gurudongmar Lake,resolved,1.0630195596433327
+Chilika Lake,resolved,2.5452631000530963
+Satkosia Gorge,resolved,10.04238975397228
+Duduma Falls,no_wikidata_entity,
+Bhitarkanika Mangroves,resolved,8.18396309934011
+Gir National Park,no_wikidata_entity,
+Rann of Kutch,name_collision_only,118.98803057825694
+Saputara Hills,no_wikidata_entity,
+Marine National Park,no_wikidata_entity,
+Lonavala,resolved,1.2131884471646888
+Mahabaleshwar,resolved,1.2199224793565044
+Matheran,resolved,0.757343169815583
+Tadoba National Park,no_wikidata_entity,
+Kaas Plateau,resolved,2.1321712070303844
+Western Ghats,name_collision_only,629.9065597772405
+Coorg Hills,no_wikidata_entity,
+Jog Falls,resolved,0.8497157493668802
+Agumbe Rainforest,no_wikidata_entity,
+Kudremukh National Park,resolved,6.559643718410128
+Bandipur National Park,resolved,0.432284812633661
+Nagarhole National Park,resolved,6.946205762024881
+Gokarna Beach,no_wikidata_entity,
+Om Beach,no_wikidata_entity,
+Mullayanagiri Peak,no_wikidata_entity,
+Ooty Hills,no_wikidata_entity,
+Kodaikanal,resolved,0.7295293816177838
+Yercaud,resolved,0.901099801135321
+Nilgiri Hills,no_wikidata_entity,
+Mudumalai National Park,resolved,6.640455950019194
+Marina Beach,resolved,1.3092782912449188
+Dhanushkodi Beach,resolved,8.138183794604258
+Varkala Beach,resolved,1.5166667806232823
+Kovalam Beach,no_wikidata_entity,
+Munnar Tea Gardens,no_wikidata_entity,
+Wayanad Hills,no_wikidata_entity,
+Silent Valley National Park,resolved,6.643775004932977
+Athirappilly Falls,resolved,2.0084926680167285
+Periyar Wildlife Sanctuary,no_wikidata_entity,
+Alleppey Backwaters,no_wikidata_entity,
+Kumarakom Backwaters,no_wikidata_entity,
+Dudhsagar Falls,resolved,0.2674888616381242
+Palolem Beach,resolved,0.2806357132139343
+Baga Beach,resolved,0.46115883372116967
+Andaman Coral Reefs,no_wikidata_entity,
+Radhanagar Beach,resolved,1.8675357527621474
+Ross Island,name_collision_only,184.23769056802905
+Diu Beach,no_wikidata_entity,
+Mount Abu,name_collision_only,5805.645196229437
+Sambhar Salt Lake,resolved,13.101979400098735
+Indian Institute of Science,no_wikidata_entity,
+Indian Institute of Technology Bombay,resolved,0.7388081944227382
+Indian Institute of Technology Delhi,resolved,0.4964751077245128
+Indian Institute of Technology Madras,resolved,0.29770941934192874
+Indian Institute of Technology Kanpur,resolved,0.8050866920778257
+Indian Institute of Technology Kharagpur,resolved,1.7631368337508857
+Indian Institute of Technology Roorkee,resolved,5.00624602807977e-05
+Indian Institute of Technology Guwahati,resolved,1.273675999531841
+Indian Institute of Technology Hyderabad,resolved,0.9021632671540224
+Indian Institute of Technology BHU,no_wikidata_entity,
+Indian Institute of Management Ahmedabad,resolved,1.674260790344
+Indian Institute of Management Bangalore,no_wikidata_entity,
+Indian Institute of Management Calcutta,resolved,9.649063818051392
+Indian Institute of Management Lucknow,resolved,8.742355197222995
+Indian Institute of Management Kozhikode,resolved,6.35268783505051
+Indian Institute of Management Indore,resolved,1.6464682153888577
+Delhi University,no_wikidata_entity,
+Jawaharlal Nehru University,resolved,1.3091600289591585
+Jamia Millia Islamia,resolved,1.4107423176525387
+Banaras Hindu University,resolved,0.8827737702396823
+Aligarh Muslim University,resolved,0.543337132349736
+University of Calcutta,resolved,0.8058930895351838
+Jadavpur University,resolved,1.56221410424982
+Presidency University,resolved,0.786465684767457
+Anna University,resolved,0.5575865814174801
+University of Madras,resolved,0.9155190547250881
+Osmania University,resolved,0.5258903462910206
+University of Hyderabad,resolved,0.09657272960389153
+Savitribai Phule Pune University,resolved,0.4936665082139671
+Mumbai University,no_wikidata_entity,
+Shiv Nadar University,resolved,0.19416221174687756
+Ashoka University,resolved,1.2596786585653705
+Christ University,no_wikidata_entity,
+Manipal Academy of Higher Education,resolved,0.7529072705395797
+Amrita Vishwa Vidyapeetham,resolved,0.9285763872810615
+VIT University,no_wikidata_entity,
+SRM Institute of Science and Technology,resolved,0.32373803531462236
+KIIT University,no_wikidata_entity,
+Utkal University,resolved,1.715503387695942
+Ravenshaw University,resolved,1.984371510317087
+Panjab University,resolved,0.6008928782996645
+Chandigarh University,resolved,0.3743471202794282
+Lovely Professional University,resolved,1.0319603251648435
+Guru Nanak Dev University,resolved,1.7060728704737502
+Himachal Pradesh University,resolved,0.7565052705066886
+North Eastern Hill University,no_wikidata_entity,
+Tezpur University,resolved,1.4957833156515463
+Gauhati University,resolved,1.171333922542848
+Sikkim University,no_wikidata_entity,
+Pondicherry University,resolved,1.5253715979132707
+University of Kerala,resolved,1.312178268077995
+Cochin University of Science and Technology,resolved,0.7582788117692447
+Calicut University,no_wikidata_entity,
+Karnataka University,no_wikidata_entity,
+Bangalore University,resolved,0.6313113485035933
+Mysore University,no_wikidata_entity,
+National Institute of Technology Trichy,no_wikidata_entity,
+National Institute of Technology Surathkal,no_wikidata_entity,
+National Institute of Technology Rourkela,no_wikidata_entity,
+National Institute of Technology Warangal,no_wikidata_entity,
+National Law School of India University,resolved,7.865527200094642
+Tata Institute of Fundamental Research,resolved,0.6393504424717175
+Indian Statistical Institute,no_wikidata_entity,
+Tata Institute of Social Sciences,resolved,6.307444425466038
+AIIMS Delhi,no_wikidata_entity,
+Armed Forces Medical College,resolved,2.0321814677395404
+National Defence Academy,resolved,4.138390142838236
+Eiffel Tower,resolved,0.004845933776502653
+Arc de Triomphe,resolved,0.012468311588647493
+Louvre Museum,resolved,2.7335941903450084e-05
+Palace of Versailles,resolved,2.958799468095399e-05
+Mont Saint-Michel,resolved,0.020419928438793283
+Normandy D-Day Beaches,no_wikidata_entity,
+Colosseum,resolved,0.03088752778950036
+Roman Forum,resolved,0.1270670319209042
+Trevi Fountain,resolved,0.022962081823363303
+Leaning Tower of Pisa,resolved,0.01956493391282245
+St. Mark's Basilica,no_wikidata_entity,
+Grand Canal,resolved,0.6808564238784623
+Pompeii,resolved,0.32835272093606144
+Amalfi Coast,resolved,3.706498951676821e-05
+Uffizi Gallery,resolved,0.10286347257572453
+Florence Cathedral,resolved,0.11148150679798442
+Acropolis of Athens,resolved,0.05768575546939543
+Santorini Caldera,no_wikidata_entity,
+Meteora Monasteries,no_wikidata_entity,
+Parthenon,resolved,0.1751433911978594
+Colosseum of Rhodes,no_wikidata_entity,
+Edinburgh Castle,resolved,0.037053723792677455
+Stonehenge,resolved,1.4581999674446954e-05
+Tower of London,resolved,0.0171081038882961
+Windsor Castle,resolved,0.17582223568831684
+Buckingham Palace,resolved,0.018969837626931114
+Hadrian's Wall,resolved,1.8458751124896664
+Cologne Cathedral,resolved,0.08377353787583243
+Brandenburg Gate,resolved,0.013522510204285507
+Checkpoint Charlie,resolved,0.3356101893494376
+Sagrada Familia,name_collision_only,503.0440392282921
+Park Guell,resolved,4.222030052255369
+Alhambra,resolved,0.17222488205492895
+Sagunto Castle,resolved,0.5266351899935747
+Prague Castle,resolved,0.050288303094301295
+Charles Bridge,resolved,0.12284471290387008
+Wieliczka Salt Mine,resolved,1.345151486488697
+Auschwitz-Birkenau,no_wikidata_entity,
+Budapest Parliament,no_wikidata_entity,
+Dubrovnik Old Town,no_wikidata_entity,
+Acropolis Museum,resolved,0.21082407518674978
+Northern Lights,no_wikidata_entity,
+Fjords of Norway,no_wikidata_entity,
+Lofoten Islands,no_wikidata_entity,
+Swiss Alps,resolved,41.566281905163656
+Matterhorn,resolved,1.5045540059068167e-05
+Iceland Geysers,no_wikidata_entity,
+Cliffs of Moher,resolved,5.075919525097311
+Versailles Palace,no_wikidata_entity,
+Winter Palace,resolved,0.30039541221680366
+Schönbrunn Palace,resolved,0.23954063607369996
+Neuschwanstein Castle,resolved,0.0012845549528291735
+Citadel of Aleppo,resolved,0.262900453695407
+Bran Castle,resolved,1.0525410365637442
+Topkapi Palace,no_wikidata_entity,
+Alcazar of Segovia,no_wikidata_entity,
+Burj Khalifa,name_collision_only,11072.933645025601
+CN Tower,name_collision_only,9204.257412905501
+Shanghai Tower,name_collision_only,1766.5925190156372
+Tokyo Skytree,name_collision_only,5328.429197422534
+Petronas Twin Towers,no_wikidata_entity,
+Space Needle,name_collision_only,8632.965990399105
+Great Wall of China,name_collision_only,59.28426550698532
+Forbidden City,resolved,4.033383113131127
+Temple of Heaven,name_collision_only,616.4702706141038
+Li River,name_collision_only,912.1588071953449
+Yellow Mountain,name_collision_only,7505.493510857241
+Terracotta Army,name_collision_only,573.2160308736924
+Zhangjiajie,name_collision_only,1875.7930868538817
+Angkor Wat,resolved,3.447110724881006
+Ta Prohm,name_collision_only,1286.3378918793542
+Bagan,name_collision_only,2247.0484455526257
+Prambanan,resolved,0.5080666365705079
+Komodo Island,resolved,4.4093484233288525
+Halong Bay,no_wikidata_entity,
+Hoi An Ancient Town,resolved,0.8068336344497745
+Marina Bay Sands,resolved,0.4301923791317738
+Gardens by the Bay,resolved,0.588931557321955
+Batu Caves,resolved,0.2135795062011303
+Shwedagon Pagoda,resolved,1.626285829579134
+Potala Palace,resolved,0.14184619543143376
+Wat Phra Kaew,resolved,0.7104377230140176
+Angkor Thom,resolved,0.784283300965372
+Petra,resolved,0.0
+Wadi Rum,resolved,1.032365657375435
+Palm Jumeirah,resolved,1.0117141392317568
+Pamukkale,resolved,0.09613836551835003
+Mount Everest,resolved,0.027296950592686976
+Lumbini,resolved,1.3914397944360206
+Inle Lake,resolved,3.7064656095866906
+Machu Picchu,resolved,6.074116507684257e-05
+Nazca Lines,resolved,1.6399499549140066
+Maracanã Stadium,resolved,0.05677644347104797
+Iguazu Falls,no_wikidata_entity,
+Salar de Uyuni,resolved,30.529993303087114
+Lake Titicaca,no_wikidata_entity,
+Easter Island Moai,name_collision_only,13240.542197237764
+Torres del Paine,resolved,29.387087150986538
+Galápagos Islands,resolved,21.54245251905468
+Chichen Itza,resolved,5.075370486040017e-05
+Copper Canyon,resolved,3.205634104876568
+Cartagena Walled City,no_wikidata_entity,
+Tenochtitlan,resolved,0.27553136346289714
+Grand Canyon,resolved,0.6201070418355795
+Antelope Canyon,resolved,0.6795131353067961
+Monument Valley,resolved,0.5879497563724055
+Yellowstone,name_collision_only,1053.6603533433592
+Niagara Falls,resolved,0.44811231585568234
+Statue of Liberty,resolved,0.004947321029033075
+Alcatraz Island,resolved,0.007605964301267091
+Times Square,resolved,0.030912245055117447
+The White House,name_collision_only,132.8047505334883
+NASA Kennedy Space Center,no_wikidata_entity,
+Hawaii Volcanoes National Park,no_wikidata_entity,
+Everglades,name_collision_only,79.50094423742101
+Banff National Park,resolved,36.69183535871451
+Pyramids of Giza,no_wikidata_entity,
+Abu Simbel,resolved,6.73193817335105e-05
+Valley of the Kings,resolved,0.10095910853518329
+Karnak Temple,no_wikidata_entity,
+Great Zimbabwe,resolved,1.2366721105473228
+Lalibela Rock Churches,no_wikidata_entity,
+Sahara Desert,no_wikidata_entity,
+Victoria Falls,resolved,0.1515220861214756
+Ngorongoro Crater,resolved,1.8532513375987696
+Mount Kilimanjaro,resolved,1.2076607003633772
+Sossusvlei,resolved,2.8617508374330636
+Table Mountain,resolved,1.1103469066495444
+Robben Island,resolved,0.9742426343374087
+Djemaa el-Fna,no_wikidata_entity,
+Saharan Dune Sea,no_wikidata_entity,
+Luxor Temple,resolved,1.0039987109452864
+Timbuktu,resolved,0.19912116206008618
+Marrakech Medina,no_wikidata_entity,
+Sydney Opera House,resolved,0.037395486788800524
+Sydney Harbour Bridge,resolved,0.11451315085081497
+Great Barrier Reef,name_collision_only,290.72362392903506
+Uluru,resolved,1.1165684283300444e-05
+Fiordland,name_collision_only,99.09899749346587
+Bay of Islands,resolved,8.69344311420548
+Hobbiton,no_wikidata_entity,
+Whitsunday Islands,resolved,6.895199545870159
+Rotorua,resolved,0.9740137248940334
+Harvard University,resolved,1.5360796498946695e-05
+MIT,no_wikidata_entity,
+University of Oxford,resolved,0.07647299715817527
+University of Cambridge,resolved,0.42849129444245926
+ETH Zurich,resolved,0.7107694333522867
+Sorbonne,resolved,0.2768264388547385
+University of Bologna,resolved,1.3219356309849
+University of Tokyo,resolved,0.09935836291085548
+Seoul National University,resolved,0.6564966233578711
+National University of Singapore,resolved,0.3348923970508749
+Peking University,resolved,0.18533748972290517
+University of Cape Town,resolved,0.1422002460128626
+Cairo University,resolved,0.7093561190093096
+Amazon Rainforest,no_wikidata_entity,
+Angel Falls,resolved,0.004786858427075342
+Amazon River,no_wikidata_entity,
+Sahara,name_collision_only,727.3130447130959
+Paricutin Volcano,no_wikidata_entity,
+Bioluminescent Bay,no_wikidata_entity,
+Waitomo Caves,resolved,1.4442457481651623
+Chocolate Hills,resolved,11.119470958390115
+Mount Roraima,resolved,7.426929626300917
+Zhangjiajie Pillars,no_wikidata_entity,
+Aurora Australis,no_wikidata_entity,
+Dead Sea,resolved,2.73076628881796
+Socotra Island,no_wikidata_entity,
+Richat Structure,resolved,0.936485019500427
+Carnival Rio de Janeiro,no_wikidata_entity,
+La Tomatina,resolved,1.1082726959216687
+Inti Raymi,no_wikidata_entity,
+Mardi Gras,no_wikidata_entity,
+Oktoberfest,resolved,0.25760174031747546
+Edinburgh Festival,resolved,0.03333139011078368
+Burning Man,resolved,0.17498574813965342
+Angkor Wat Sunrise,no_wikidata_entity,
+Cappadocia Hot Air Balloons,no_wikidata_entity,
+Danxia Landform,no_wikidata_entity,
+Prolom Banja,no_wikidata_entity,
+Zhouzhuang,no_wikidata_entity,
+British Museum,resolved,0.019196730114717234
+Louvre,no_wikidata_entity,
+Vatican Museums,resolved,0.37060084924683134
+Smithsonian Institution,resolved,0.03235890808467759
+Hermitage Museum,resolved,0.2935155712792862
+Prado Museum,no_wikidata_entity,
+National Palace Museum,resolved,0.3152467472401491
+Rijksmuseum,resolved,0.028076056470029094
+National Museum of Anthropology,resolved,0.8801609605658008
+Egyptian Museum,resolved,0.21396679309751193
+Guggenheim Bilbao,no_wikidata_entity,
+Tate Modern,resolved,0.036415495743632356
+Anne Frank House,resolved,0.623980416819877
+Pompeii Archaeological Site,no_wikidata_entity,
+Ephesus,resolved,1.1122160683832576
+Troy,resolved,0.0
+Gallipoli,resolved,11.90055248656614
+Hiroshima Peace Memorial,resolved,0.13776910268255343
+Normandy American Cemetery,no_wikidata_entity,
+Auschwitz I and II,no_wikidata_entity,
+Berlin Wall,resolved,3.50755260500917
+Alcatraz Federal Penitentiary,resolved,0.03242569399216085
+Tiananmen Square,resolved,0.14526364182187826
+Independence Hall,resolved,0.09562088801716098
+Gettysburg Battlefield,resolved,0.8676372075891056
+Vatican City,resolved,0.06972228303150535
+Mount Sinai,resolved,0.1503716008898531
+Mecca,resolved,1.1501420156924149e-05
+Medina,resolved,0.18536219874903723
+Temple Mount,resolved,0.04055723345602578
+Western Wall,resolved,0.03213192227198803
+Church of the Holy Sepulchre,resolved,0.018708324693652193
+Varanasi Ghats,no_wikidata_entity,
+Bodh Gaya,resolved,0.143689041172781
+Golden Rock,name_collision_only,2081.334895673372
+Borobudur,resolved,0.4854475948390541
+Amarnath Cave,no_wikidata_entity,
+Haridwar Ghat,no_wikidata_entity,
+Shinto Grand Shrine of Ise,no_wikidata_entity,
+Las Vegas Strip,resolved,0.5907155128472729
+Shibuya Crossing,no_wikidata_entity,
+Harajuku,resolved,0.3840976959866788
+Tsukiji Outer Market,no_wikidata_entity,
+Montmartre,resolved,0.04058752564811044
+Champs-Élysées,no_wikidata_entity,
+Marrakech Medina Souks,no_wikidata_entity,
+Bund,no_wikidata_entity,
+Djemaa el-Fna Square,no_wikidata_entity,
+Petőfi Bridge Area,no_wikidata_entity,
+Canals of Amsterdam,no_wikidata_entity,
+Kowloon Walled City,resolved,1.3346547854011837
+Colaba Causeway,resolved,0.1962428468312046
+Hauz Khas Village,no_wikidata_entity,
+Pamukkale Terraces,no_wikidata_entity,
+Danube River Cruise,no_wikidata_entity,
+Salto del Tequendama,no_wikidata_entity,
+Preikestolen,resolved,0.1658977069909654
+Cappadocia Underground Cities,no_wikidata_entity,
+Sugarloaf Mountain,resolved,0.08532827062847011
+Zhangjiajie Glass Bridge,resolved,4.976027716031991
+Sacred Cenotes of Chichen Itza,no_wikidata_entity,
+Huacachina,resolved,1.0855996152699314
+Zhouzhuang Water Town,no_wikidata_entity,
+Pena Palace,resolved,4.576560499130359e-05
+Quinta da Regaleira,resolved,0.4219911095775802
+Skellig Michael,resolved,0.3264188895944934
+Longyearbyen,resolved,3.7829943503700386e-05
+Göbekli Tepe,resolved,4.941998602235762e-05
+Lascaux Cave,no_wikidata_entity,
+Altamira Cave,no_wikidata_entity,
+Chauvet Cave,resolved,0.5369835552627023
+Serengeti,resolved,29.628729286627475
+Banff,resolved,0.1727783633180106
+Kruger National Park,resolved,7.277311565896585
+Galápagos,name_collision_only,9820.921576789651
+Zhangjiajie National Forest Park,resolved,6.344240602120221
+Blue Mountains,resolved,12.04421947071869
+Plitvice Lakes,resolved,1.5334008044580936
+Sagarmatha,no_wikidata_entity,
+CERN,resolved,0.2829934286282807
+Arecibo Observatory,resolved,0.2840632269085489
+Palomar Observatory,resolved,0.12028445763042774
+Mauna Kea Observatories,no_wikidata_entity,
+Large Hadron Collider,resolved,0.6053687942363978
+Atacama Large Millimeter Array,resolved,0.6945717969445725
+Millau Viaduct,resolved,0.2625527139428702
+Forth Bridge,resolved,0.2527800029508194
+Øresund Bridge,resolved,0.29615220190845404
+Rialto Bridge,resolved,0.09810294086651467
+Pantheon,resolved,0.02296285427481558
+Spanish Steps,resolved,0.1545612501417951
+Herculaneum,resolved,0.09553516988180459
+Cinque Terre,resolved,1.066730703433853
+Dolomites,resolved,2.3421292159551617
+Lake Como,resolved,1.7921740809754485
+Positano,resolved,0.24215886317726903
+Matera,resolved,3.706498951676821e-05
+Alberobello,resolved,1.7451189703199796
+Bordeaux,resolved,4.2879700055969046e-05
+Dune du Pilat,no_wikidata_entity,
+Carcassonne,resolved,0.316119487565321
+Mont Blanc,resolved,2.470999301117881e-05
+Loire Valley,name_collision_only,71.93938538822925
+Bruges,resolved,2.6302896072724925e-05
+Ghent,resolved,0.167112780508959
+Hallstatt,resolved,0.7083940805091998
+Cesky Krumlov,no_wikidata_entity,
+Bruges Belfry,no_wikidata_entity,
+Ronda,resolved,0.13833528651270896
+Toledo,resolved,1.3207843568050182
+Santiago de Compostela,resolved,0.9565126430632744
+Lisbon Tram 28,no_wikidata_entity,
+Belem Tower,no_wikidata_entity,
+Douro Valley,no_wikidata_entity,
+Sintra,resolved,0.039246483446296915
+Guimarães,resolved,0.4569193377441045
+Meteora,resolved,0.7347308573157062
+Delphi,resolved,0.01162922358268763
+Corfu Old Town,no_wikidata_entity,
+Rhodes Old Town,no_wikidata_entity,
+Knossos,resolved,0.025924850219089992
+Kotor,resolved,0.6004207598076938
+Plitvice,no_wikidata_entity,
+Mostar Bridge,no_wikidata_entity,
+Sarajevo Old Bazaar,no_wikidata_entity,
+Vilnius Old Town,resolved,0.2665932276801906
+Hill of Crosses,resolved,0.8654665075221357
+Riga Art Nouveau,no_wikidata_entity,
+Tallinn Old Town,resolved,2.7720978926085174e-05
+Wieliczka,resolved,0.8179722880550104
+Auschwitz Memorial,no_wikidata_entity,
+Wawel Castle,resolved,0.05704344353241846
+Masada,resolved,0.13549739670036487
+Caesarea,resolved,0.887820060359628
+Fushimi Inari Shrine,no_wikidata_entity,
+Arashiyama Bamboo Grove,no_wikidata_entity,
+Senso-ji,no_wikidata_entity,
+Nijo Castle,no_wikidata_entity,
+Kinkakuji,no_wikidata_entity,
+Hiroshima Peace Park,no_wikidata_entity,
+Itsukushima Shrine,resolved,0.29554098383828703
+Nara Deer Park,no_wikidata_entity,
+Todai-ji,no_wikidata_entity,
+Hakone,resolved,3.479574123405294
+Ryoanji,no_wikidata_entity,
+Mount Koya,no_wikidata_entity,
+Osaka Castle,resolved,3.923573587057888e-05
+Gion District,no_wikidata_entity,
+Kuromon Market,resolved,0.25718684942912334
+Shirakawa-go,no_wikidata_entity,
+Arashiyama,resolved,1.2423934241411412
+Gyeongbokgung Palace,no_wikidata_entity,
+Bukchon Hanok Village,resolved,0.7014776904221306
+DMZ,no_wikidata_entity,
+Jeju Island,resolved,0.6506454412871673
+Forbidden City Beijing,no_wikidata_entity,
+Summer Palace,resolved,1.0515902802286818
+West Lake,resolved,0.9300429513501136
+Leshan Giant Buddha,resolved,0.09904748940716393
+Longmen Grottoes,resolved,0.318124499336817
+Jiuzhaigou,no_wikidata_entity,
+Chengdu Research Base of Giant Panda Breeding,resolved,0.6474902921796902
+Dazu Rock Carvings,resolved,1.5318534753977442
+Li River Cruise,no_wikidata_entity,
+Dragon's Backbone Rice Terraces,no_wikidata_entity,
+Zhoushuangu Ancient Town,no_wikidata_entity,
+Havana Old Town,no_wikidata_entity,
+Colonia del Sacramento,resolved,1.4301871322732844
+Cartagena,resolved,1.4142018097185354
+Colca Canyon,resolved,7.778135521211168
+Rainbow Mountain,name_collision_only,5610.054524211242
+Tikal,resolved,0.016731495613041904
+Teotihuacan,resolved,1.1632411107943056e-05
+Chichen Itza El Castillo,no_wikidata_entity,
+Palenque,resolved,0.3370189001595337
+Oaxaca Monte Alban,no_wikidata_entity,
+Tulum,resolved,3.612125329192573
+Tulum Underground Cenotes,no_wikidata_entity,
+Fernando de Noronha,resolved,0.21817836053650297
+Lençóis Maranhenses,name_collision_only,100.36672933963173
+Pantanal,name_collision_only,171.60328472502826
+Ouro Preto,resolved,0.46432702032580486
+Petrópolis,resolved,1.1414115751885732e-05
+Moai Statues,no_wikidata_entity,
+Atacama Desert,name_collision_only,118.60812264746173
+Patagonia Torres del Paine,no_wikidata_entity,
+Perito Moreno Glacier,resolved,5.625430800289013
+Ushuaia,resolved,0.6297550411402582
+Salar de Atacama,resolved,9.420922639097935
+Lake District,name_collision_only,11260.81672468718
+Aswan High Dam,no_wikidata_entity,
+Marrakech Majorelle Garden,no_wikidata_entity,
+Erg Chebbi,resolved,5.781559412177448
+Fes el-Bali,no_wikidata_entity,
+Volubilis,resolved,0.25070053087821403
+Chefchaouen,resolved,1.3890522933786318
+Atlas Mountains,resolved,1.329218607583443
+Sahara Tadrart Acacus,no_wikidata_entity,
+Djenné Great Mosque,no_wikidata_entity,
+Dogon Country,resolved,29.982306223952115
+Olduvai Gorge,resolved,0.00033358524069784605
+Bwindi Impenetrable Forest,resolved,3.3426972277007194
+Virunga Mountains,resolved,8.342314510872122
+Sossusvlei Dunes,no_wikidata_entity,
+Fish River Canyon,resolved,13.365680388079042
+Cape of Good Hope,resolved,0.20113015696157807
+Zanzibar Stone Town,no_wikidata_entity,
+Petra Treasury,no_wikidata_entity,
+Jerash,resolved,0.23590721182171065
+Burj Al Arab,no_wikidata_entity,
+Sheikh Zayed Grand Mosque,name_collision_only,1528.316819706973
+Hagia Sophia,resolved,0.03087516731557826
+Blue Mosque,name_collision_only,1312.7119674211115
+Cappadocia,resolved,2.759896502419544
+Sumela Monastery,no_wikidata_entity,
+Byblos,resolved,0.396047699455057
+Baalbek,resolved,0.2962429764554761
+Church of the Nativity,resolved,0.017295511394052162
+Persepolis,resolved,1.1765163534615954
+Isfahan Imam Mosque,no_wikidata_entity,
+Uluru Kata Tjuta,no_wikidata_entity,
+Daintree Rainforest,resolved,4.111661280150407
+Kakadu National Park,resolved,46.78284130062146
+Great Ocean Road,name_collision_only,51.50415080387122
+Bondi Beach,resolved,0.6639805307913088
+Milford Sound,resolved,0.9644304217921545
+Tongariro Alpine Crossing,resolved,6.256797519020906
+Rotorua Wai-O-Tapu,no_wikidata_entity,
+Fiordland Doubtful Sound,no_wikidata_entity,
+Bay of Plenty,name_collision_only,72.59588838767094
+Waitangi Treaty Grounds,resolved,1.6958671778007193
+Abel Tasman National Park,resolved,0.9945349523632311
+Sigiriya,resolved,5.514728320893857e-05
+Dambulla Cave Temple,no_wikidata_entity,
+Kandy Temple of Tooth,no_wikidata_entity,
+Bali Rice Terraces,no_wikidata_entity,
+Mount Bromo,resolved,0.42658431290554333
+Komodo Dragon Habitat,no_wikidata_entity,
+Phong Nha Caves,no_wikidata_entity,
+Banaue Rice Terraces,resolved,9.23349576074191
+Palawan Puerto Princesa,no_wikidata_entity,
+Caltech,no_wikidata_entity,
+Princeton University,resolved,0.49417564664047864
+Yale University,resolved,0.20744926428679733
+Imperial College London,resolved,0.3937476404494546
+London School of Economics,no_wikidata_entity,
+Heidelberg University,resolved,0.25035146641273326
+University of St Andrews,resolved,0.5847706892241527
+Moscow State University,no_wikidata_entity,
+University of Melbourne,resolved,0.20510490244287324
+Namib Desert,no_wikidata_entity,
+Skeleton Coast,name_collision_only,58.285658889676554
+Okavango Delta,resolved,11.119508023353053
+Mount Nyiragongo,resolved,0.37065026744141466
+Tsingy de Bemaraha,no_wikidata_entity,
+Avenue of the Baobabs,resolved,1.0340103123736766
+Masoala Peninsula,resolved,19.716507637429125
+Serengeti-Masai Mara Ecosystem,no_wikidata_entity,
+Mount Kenya,resolved,12.431963923957118
+Simien Mountains,no_wikidata_entity,
+Delphi Oracle Site,no_wikidata_entity,
+Venice Carnival,no_wikidata_entity,
+Pompeii Amphitheatre,no_wikidata_entity,
+Verona Arena,resolved,0.3033850239696228
+Ravenna Mosaics,no_wikidata_entity,
+Mount Etna,resolved,0.49725741377023264
+Stromboli,resolved,1.282905895782142
+Amalfi,resolved,0.23440311638311073
+Bergamo Old Town,no_wikidata_entity,
+Piazza Navona,resolved,0.021685402931111434
+Capri,resolved,2.8163421969022144e-05
+Peloponnese Mycenae,no_wikidata_entity,
+Epidaurus Theatre,no_wikidata_entity,
+Olympia,resolved,0.030838102214659005
+Crete Samaria Gorge,no_wikidata_entity,
+Olympos National Park,resolved,0.5198939191697222
+Lindos Acropolis,no_wikidata_entity,
+Corfu Venetian Forts,no_wikidata_entity,
+Santorini Akrotiri,no_wikidata_entity,
+Knossos Palace,no_wikidata_entity,
+Delos,resolved,0.7149478176353559
+Rhodes Colossus Site,no_wikidata_entity,
+Paros,resolved,4.741832136422136
+Mykonos,resolved,2.9425312929497416e-05
+Epidaurus Sanctuary,no_wikidata_entity,
+Viking Ship Museum,resolved,1.1759338153686703
+Vigeland Sculpture Park,no_wikidata_entity,
+Copenhagen Nyhavn,no_wikidata_entity,
+The Little Mermaid,resolved,0.19868831312031943
+Tivoli Gardens,resolved,2.4279735810992007e-05
+Malmö Turning Torso,no_wikidata_entity,
+ABBA Museum,no_wikidata_entity,
+Vasa Museum,resolved,0.44101460186390307
+Gamla Stan,no_wikidata_entity,
+Helsinki Cathedral,resolved,0.05365536301775966
+Suomenlinna,resolved,0.09387791924777442
+Temppeliaukio Church,resolved,0.4405268579023795
+Tallinn Alexander Nevsky Cathedral,no_wikidata_entity,
+Riga Central Market,resolved,0.46882750188290595
+Dachau Concentration Camp,no_wikidata_entity,
+Nuremberg Old Town,no_wikidata_entity,
+Rothenburg ob der Tauber,resolved,0.020134272182144048
+Black Forest,resolved,33.56412399831057
+Rhine Valley,no_wikidata_entity,
+Linderhof Palace,resolved,1.2413787052195753
+Zugspitze,resolved,0.019292007349983972
+Bodensee,name_collision_only,167.61723353277458
+Nuremberg Castle,resolved,0.22532467690149588
+Wittenberg,resolved,7.502208351949159
+Bamberg,resolved,0.0
+Lübeck,resolved,0.553858239329729
+Dresden Frauenkirche,no_wikidata_entity,
+Zwinger Palace,no_wikidata_entity,
+Wartburg Castle,no_wikidata_entity,
+Heidelberg Castle,resolved,0.12520910948089856
+Berchtesgaden,resolved,1.6665192749245237
+Elbe Sandstone Hills,no_wikidata_entity,
+Aachen Cathedral,resolved,0.03813135250845079
+Trier,resolved,0.03080103722435215
+Potsdam Sanssouci,no_wikidata_entity,
+Saxon Switzerland National Park,resolved,9.005634150091845
+Meissen Porcelain,no_wikidata_entity,
+Quedlinburg,resolved,0.9461549911036835
+Versailles Gardens,no_wikidata_entity,
+Chartres Cathedral,no_wikidata_entity,
+Cluny Abbey,resolved,1.4909110012047995
+Albi Cathedral,resolved,0.023745062562098063
+Pont du Gard,resolved,0.019776265777931405
+Carcassonne Cite,no_wikidata_entity,
+Loire Châteaux Chambord,no_wikidata_entity,
+Chenonceau,no_wikidata_entity,
+Reims Cathedral,resolved,0.20395227313442607
+Strasbourg Cathedral,no_wikidata_entity,
+Bayeux Tapestry,resolved,0.41097793854317305
+Palace of the Popes,no_wikidata_entity,
+Lascaux Cave Paintings,no_wikidata_entity,
+Versailles Hall of Mirrors,no_wikidata_entity,
+Trolltunga,resolved,0.46560518110635374
+Kjeragbolten,resolved,5.677885917480469
+Reine,resolved,0.6059430346322457
+Stockholm Archipelago,no_wikidata_entity,
+Göta Canal,name_collision_only,74.01587181382705
+Danish Viking Ship Museum,no_wikidata_entity,
+Kronborg Castle,resolved,0.1924459361520416
+Aarhus Old Town,no_wikidata_entity,
+Olavinlinna Castle,resolved,0.8069508746433118
+Lake Saimaa,no_wikidata_entity,
+Gion Festival,no_wikidata_entity,
+Nikko Toshogu,no_wikidata_entity,
+Kamakura Great Buddha,no_wikidata_entity,
+Kyoto Philosopher's Path,no_wikidata_entity,
+Miyajima Itsukushima,no_wikidata_entity,
+Nishiki Market,resolved,0.3073715308132252
+Hakone Open Air Museum,no_wikidata_entity,
+Matsumoto Castle,resolved,0.6491448737360292
+Kanazawa Kenrokuen,no_wikidata_entity,
+Goa Portuguese Churches,no_wikidata_entity,
+Patan Rani ki Vav Water Architecture,no_wikidata_entity,
+Loch Lomond,resolved,7.300287043085841
+Ben Nevis,resolved,0.014301462201887076
+Glencoe,resolved,1.830729255339104
+The Blarney Stone,name_collision_only,411.24562639784733
+Powerscourt Gardens,no_wikidata_entity,
+Rock of Cashel,resolved,1.1887258530497815
+Connemara,resolved,5.511758263748751
+Aran Islands,resolved,2.224574600123213
+Glendalough,resolved,0.11160182752377511
+Newgrange,resolved,0.04817164576593378
+Clonmacnoise,resolved,0.30095599502296805
+Cork English Market,no_wikidata_entity,
+Bunratty Castle,resolved,0.23250414455906687
+Dingle Peninsula,resolved,8.800338644214648
+Burren,resolved,12.888204747463845
+La Rioja Wine Region,no_wikidata_entity,
+Bilbao,resolved,0.539896908256228
+San Sebastián,resolved,0.23699708684794327
+Seville Cathedral,resolved,0.010688688014807471
+Alcazar of Seville,no_wikidata_entity,
+Granada Albaicín,no_wikidata_entity,
+Córdoba Mezquita,no_wikidata_entity,
+Toledo Cathedral,resolved,0.04985207186024093
+Seville Semana Santa,no_wikidata_entity,
+Valencia Las Fallas,no_wikidata_entity,
+Palma Cathedral Mallorca,no_wikidata_entity,
+Teide Volcano,no_wikidata_entity,
+Montserrat,resolved,2.895744540831804
+Venice Doge's Palace,no_wikidata_entity,
+Amalfi Cathedral,resolved,0.2636557142578476
+Ravenna Theodoric Mausoleum,no_wikidata_entity,
+Florence Baptistery,resolved,0.044642585403851825
+Assisi Basilica,no_wikidata_entity,
+Turin Shroud,no_wikidata_entity,
+Trulli of Alberobello,no_wikidata_entity,
+Matera Sassi,no_wikidata_entity,
+Venice Murano Island,no_wikidata_entity,
+Venice Burano Island,no_wikidata_entity,
+Florence Ponte Vecchio,no_wikidata_entity,
+Milan Duomo,no_wikidata_entity,
+Lake Garda,resolved,2.591788853653469
+Pompeii Lupanare,no_wikidata_entity,
+Savannah Historic District,resolved,0.4600438593017001
+New Orleans French Quarter,no_wikidata_entity,
+Acadia National Park,resolved,2.6504543683441813e-05
+Carlsbad Caverns,no_wikidata_entity,
+Monument Valley Mittens,no_wikidata_entity,
+Crater Lake,resolved,1.2651808349452003
+Arches National Park,resolved,4.927156859653976
+Zion National Park,resolved,12.398444600669576
+Bryce Canyon,resolved,5.187445464419256
+Sequoia National Park,resolved,20.520896724073076
+Mesa Verde,resolved,7.99791400195261
+Axum Obelisks,no_wikidata_entity,
+Timbuktu Manuscripts,no_wikidata_entity,
+Sossusvlei Dead Vlei,no_wikidata_entity,
+Chobe National Park,resolved,29.850883327585723
+Lalibela Timkat Festival,no_wikidata_entity,
+Tsodilo Hills,resolved,0.7081694305208447
+Virunga Nyiragongo Hike,no_wikidata_entity,
+Nha Trang Beach,no_wikidata_entity,
+Mekong Delta,resolved,1.9697558305554173
+Hoi An Lantern Festival,no_wikidata_entity,
+Luang Prabang,resolved,0.7554354754885148
+Plain of Jars,resolved,0.3602277404402995
+Sigiriya Rock Pool,no_wikidata_entity,
+Kanchanaburi Death Railway,no_wikidata_entity,
+Ayutthaya,no_wikidata_entity,
+Sukhothai,resolved,12.187793641718727
+Chiang Rai White Temple,no_wikidata_entity,
+Komodo Sunset Cruise,no_wikidata_entity,
+Raja Ampat,name_collision_only,64.65060817887701
+Machu Picchu Trail,no_wikidata_entity,
+Inca Salt Pans Maras,no_wikidata_entity,
+Moray Inca Laboratory,no_wikidata_entity,
+Ollantaytambo,resolved,0.7971171123401922
+Colca Canyon Condors,no_wikidata_entity,
+Amazon Canopy Walk,no_wikidata_entity,
+Cabo San Lucas,resolved,1.1485464735039916
+Palenque Jungle Temple,no_wikidata_entity,
+Copper Canyon Train,no_wikidata_entity,
+Havana Malecón,no_wikidata_entity,
+Trinidad Cuba,no_wikidata_entity,
+Monteverde Cloud Forest,no_wikidata_entity,
+Arenal Volcano,resolved,0.2779877029733105
+Galápagos Blue-Footed Boobies,no_wikidata_entity,
+Cartagena Rosario Islands,no_wikidata_entity,
+Cali Salsa Scene,no_wikidata_entity,
+Medellín Cable Car,no_wikidata_entity,
+Galápagos Giant Tortoises,no_wikidata_entity,
+Buenos Aires Recoleta Cemetery,no_wikidata_entity,
+Perito Moreno Ice Walk,no_wikidata_entity,
+Angel Falls Overfly,no_wikidata_entity,
+Poblet Monastery,resolved,0.11992188159524267
+Tarragona Roman Theatre,no_wikidata_entity,
+Cuenca Hanging Houses,no_wikidata_entity,
+Dubrovnik City Walls Walk,no_wikidata_entity,
+Rovinj Old Town,no_wikidata_entity,
+Hvar Lavender Fields,no_wikidata_entity,
+Pula Amphitheatre,no_wikidata_entity,
+Kotor City Walls,no_wikidata_entity,
+Plovdiv Old Town,no_wikidata_entity,
+Rila Monastery,resolved,6.274419837194682
+Ohrid Old Town,no_wikidata_entity,
+Kotor Snake Island,no_wikidata_entity,
+Berat Castle,no_wikidata_entity,
+Gjirokastër Old Town,no_wikidata_entity,
+Butrint,resolved,0.4892618503954846
+Lake Bled,resolved,0.07099422026102281
+Skocjan Caves,no_wikidata_entity,
+Piran,resolved,0.13712381611876528
+Sarajevo Old Bazaar Bascarsija,no_wikidata_entity,
+Old Bridge Mostar,no_wikidata_entity,
+Plovdiv Roman Theatre,no_wikidata_entity,
+Ephesus Library of Celsus,no_wikidata_entity,
+Pergamon Acropolis,no_wikidata_entity,
+Troy Schliemann,no_wikidata_entity,
+Pamukkale Cotton Castle,no_wikidata_entity,
+Ani Ruins,no_wikidata_entity,
+Chichen Itza Cenote Sagrado,no_wikidata_entity,
+Tenochtitlan Templo Mayor,no_wikidata_entity,
+Tepoztlán Pyramid,no_wikidata_entity,
+Bacalar Lagoon,no_wikidata_entity,
+Guanajuato City,no_wikidata_entity,
+Oaxaca Monte Albán Zapotec,no_wikidata_entity,
+Cobá Maya Ruins,no_wikidata_entity,
+Hierve el Agua,resolved,0.3125626301943569
+Merida Yellow City,no_wikidata_entity,
+Xcaret Eco Park,no_wikidata_entity,
+Patagonia Puerto Natales,no_wikidata_entity,
+Rapa Nui Rano Raraku,no_wikidata_entity,
+Valparaíso,resolved,1.449122847709716
+Cartagena San Felipe Fort,no_wikidata_entity,
+Ciudad Perdida,resolved,0.9185564572547449
+Caño Cristales,resolved,1.6918868193258116
+Kaieteur Falls,resolved,0.4107536102409086
+Bonaire Coral Reef,no_wikidata_entity,
+Trinidad and Tobago Pitch Lake,no_wikidata_entity,
+Montevideo Old City,no_wikidata_entity,
+Salt Cathedral Zipaquirá,no_wikidata_entity,
+Lamu Old Town,resolved,5.635660744398855
+Maasai Mara,no_wikidata_entity,
+Amboseli National Park,resolved,1.8532884022522913
+Diani Beach,resolved,4.421901961031743
+Lake Nakuru,resolved,5.241730024827686e-05
+Aksum Obelisks,no_wikidata_entity,
+Blue Nile Falls,resolved,0.9338310256591111
+Gondar Castles,no_wikidata_entity,
+Danakil Depression,resolved,0.9303692363139466
+Omo Valley Tribes,no_wikidata_entity,
+Bwindi Gorilla Trekking,no_wikidata_entity,
+Rwenzori Mountains,resolved,1.3266690020809921
+Lake Malawi,name_collision_only,91.95483617776927
+Chobe Elephant Swim,no_wikidata_entity,
+Toubkal Summit,no_wikidata_entity,
+Dades Gorge,no_wikidata_entity,
+Todra Gorge,no_wikidata_entity,
+Koutoubia Mosque,resolved,0.22697218138347416
+Essaouira Ramparts,resolved,0.2476107309632862
+Fes Tanneries,no_wikidata_entity,
+Leptis Magna,resolved,0.06523846646807833
+Rift Valley Lakes,name_collision_only,923.756991595364
+Sossusvlei Sunrise,no_wikidata_entity,
+Sahara Erg Chebbi Stars,no_wikidata_entity,
+Kimberley Region,no_wikidata_entity,
+Bungle Bungle Range,resolved,6.836151140943418
+Ningaloo Reef,resolved,8.061656549589244
+Coober Pedy,resolved,1.619111312567166
+Whitsunday Whitehaven Beach,no_wikidata_entity,
+Lord Howe Island,resolved,3.158590019357608e-05
+Queenstown Luge,no_wikidata_entity,
+Bay of Fires,resolved,4.781048643184647
+Cradle Mountain,resolved,1.4970795586109837
+Fiordland Sandfly Point,no_wikidata_entity,
+Bhutan Tiger's Nest,no_wikidata_entity,
+Bhutan Punakha Dzong,no_wikidata_entity,
+Angkor Sunrise Reflection,no_wikidata_entity,
+Inle Lake Floating Gardens,no_wikidata_entity,
+Phang Nga Bay,resolved,12.327716906201049
+Ayutthaya Wat Mahathat,no_wikidata_entity,
+Halong Bay Kayak Cave,no_wikidata_entity,
+Hoi An Ancient Tailors,no_wikidata_entity,
+Mekong Crossing,no_wikidata_entity,
+Dambulla Cave Murals,no_wikidata_entity,
+Polonnaruwa Ancient City,no_wikidata_entity,
+Anuradhapura Sacred Bo Tree,no_wikidata_entity,
+Kandy Esala Perahera,no_wikidata_entity,
+Samarkand Registan,no_wikidata_entity,
+Bukhara Old City,no_wikidata_entity,
+Khiva Itchan Kala,no_wikidata_entity,
+Lake Baikal,resolved,21.932374967417594
+Trans-Siberian Railway,resolved,0.7579038452878465
+Caucasus Kazbegi,no_wikidata_entity,
+Tbilisi Old Town,no_wikidata_entity,
+Gobustan Rock Art,resolved,3.4284779088406556
+Baku Flame Towers,no_wikidata_entity,
+Derbent Old City,no_wikidata_entity,
+Pamir Highway,no_wikidata_entity,
+Antelope Canyon Light Beams,no_wikidata_entity,
+Horseshoe Bend,resolved,0.8400751391830826
+White Sands National Park,resolved,1.0825063908504702
+Badlands National Park,resolved,0.0
+Denali,resolved,0.07305479926171955
+Kenai Fjords,no_wikidata_entity,
+Glacier Bay,name_collision_only,53.44211129539299
+Redwood National Park,no_wikidata_entity,
+Mammoth Cave,resolved,1.1430320688984252
+Congaree National Park,resolved,4.8195948462677526e-05
+Kauai Na Pali Coast,no_wikidata_entity,
+Joshua Tree National Park,resolved,0.757546662395836
+Dead Sea Floating Experience,no_wikidata_entity,
+Jerash Roman Ruins,no_wikidata_entity,
+Oman Wahiba Sands,no_wikidata_entity,
+Muscat Mutrah Souq,no_wikidata_entity,
+Wadi Shab,resolved,0.9845040971453546
+Amalfi Drive,name_collision_only,9161.89732596131
+Pompeii Thermopolium,no_wikidata_entity,
+Orvieto Cathedral,resolved,1.1666411311474727
+Matera Underground Cisterns,no_wikidata_entity,
+Sicily Etna Crater Walk,no_wikidata_entity,
+Val d'Orcia,resolved,3.706499030685677e-05
+Positano Cliffside,no_wikidata_entity,
+Procida Island,no_wikidata_entity,
+Gaeta Medieval Town,no_wikidata_entity,
+Civita di Bagnoregio,resolved,1.5892528060831548
+Alberobello Trulli District,no_wikidata_entity,
+Maratea,resolved,1.0502128231966046
+Bergamo Funicolare,no_wikidata_entity,
+Alghero Coral Coast,no_wikidata_entity,
+Manarola Sunset,no_wikidata_entity,
+Djemila Roman Ruins,no_wikidata_entity,
+Timgad Roman City,no_wikidata_entity,
+Kerkouane Punic City,no_wikidata_entity,
+El Djem Amphitheatre,no_wikidata_entity,
+Kairouan Great Mosque,no_wikidata_entity,
+Carthage Ruins,no_wikidata_entity,
+Erg Ubari Lakes,no_wikidata_entity,
+Ghadamès Old Town,no_wikidata_entity,
+Senegal Pink Lake,no_wikidata_entity,
+Goree Island,no_wikidata_entity,
+Larabanga Mosque,resolved,23.334968921829898
+Boabeng-Fiema Monkey Sanctuary,resolved,2.5779742325431023
+Elmina Castle,resolved,1.3290612898773355
+Palau Jellyfish Lake,no_wikidata_entity,
+Vanuatu Tanna Volcano,no_wikidata_entity,
+Bora Bora Lagoon,no_wikidata_entity,
+Moorea Heart-Shaped Bay,no_wikidata_entity,
+Samoa To Sua Ocean Trench,no_wikidata_entity,
+Alhambra Nasrid Palaces,no_wikidata_entity,
+Vatican Gardens,no_wikidata_entity,
+Rome Appian Way,no_wikidata_entity,
+Ostia Antica,resolved,0.6849180919053017
+Vienna Kunsthistorisches Museum,no_wikidata_entity,
+Vienna Belvedere,no_wikidata_entity,
+Vienna Spanish Riding School,no_wikidata_entity,
+Innsbruck Old Town,no_wikidata_entity,
+Hallstatt Salt Mine,no_wikidata_entity,
+Ljubljana Old Town,no_wikidata_entity,
+Postojna Cave,resolved,0.5031091462219421
+Predjama Castle,resolved,0.8702726371624795
+Bled Island,resolved,0.124954726609849
+Soca Valley,no_wikidata_entity,
+Dubrovnik Lokrum Island,no_wikidata_entity,
+Oaxaca Mezcal Distillery,no_wikidata_entity,
+Campeche Walled City,no_wikidata_entity,
+Quebrada Cliff Divers,no_wikidata_entity,
+Sumidero Canyon,resolved,7.323843936748246
+Tequila Town,no_wikidata_entity,
+Monteverde Hanging Bridges,no_wikidata_entity,
+Tortuguero,resolved,5.848298027330931
+Montevideo Rambla,no_wikidata_entity,
+Torres del Paine W Trek,no_wikidata_entity,
+San Pedro de Atacama Geysers,no_wikidata_entity,
+Cartagena Sunset Cocktail,no_wikidata_entity,
+Galápagos Snorkel,no_wikidata_entity,
+Lake District Bariloche,no_wikidata_entity,
+Chefchaouen Blue Streets,no_wikidata_entity,
+Marrakech Souks,no_wikidata_entity,
+Atlas Mountains Berber Villages,no_wikidata_entity,
+Dakhla Lagoon,no_wikidata_entity,
+Siwa Oasis,resolved,0.6458204122203542
+White Desert,resolved,7.064458999096046
+Wadi Al-Hitan,resolved,13.785472642650783
+Kharga Oasis,resolved,22.239016046706503
+Aswan Philae Temple,no_wikidata_entity,
+Luxor Winter Palace,no_wikidata_entity,
+Bagan Dhammayangyi Temple,no_wikidata_entity,
+Luang Prabang Tak Bat,no_wikidata_entity,
+Plain of Jars Jar Field One,no_wikidata_entity,
+Chiang Rai White Temple Interior,no_wikidata_entity,
+Angkor Bayon Faces,no_wikidata_entity,
+Bali Tirta Empul,no_wikidata_entity,
+Taman Negara Malaysia,no_wikidata_entity,
+Semporna Diving,no_wikidata_entity,
+Mount Kinabalu,no_wikidata_entity,
+Mulu Caves,no_wikidata_entity,
+Langkawi Sky Bridge,resolved,0.5841620013678759
+Penang Georgetown,no_wikidata_entity,
+Kota Bharu Royal Town,no_wikidata_entity,
+Pushkar Lake,resolved,0.5991573924217594
+Chopta Tungnath,no_wikidata_entity,
+Khecheopalri Lake,resolved,1.1075327749646116
+Quebrada de Humahuaca,resolved,0.1174183666048524
+Cerro Aconcagua Base Camp,no_wikidata_entity,
+Irazú Volcano Costa Rica,no_wikidata_entity,
+Roatan Island,no_wikidata_entity,
+San Blas Islands,resolved,35.72660185503562
+Tikal Jungle Hotel,no_wikidata_entity,
+Chichicastenango Market,resolved,1.173408465275643
+Lake Atitlán,no_wikidata_entity,
+Akagera National Park,resolved,27.549141233932033
+Volcanoes National Park,resolved,6.629634905206931
+Kigali Genocide Memorial,resolved,0.7154401388905578
+Bazaruto Archipelago,resolved,11.252047436021726
+Tofo Beach,no_wikidata_entity,
+Malindi Watamu Marine Park,no_wikidata_entity,
+Swahili Coast Lamu,no_wikidata_entity,
+Dakar Slave Island Ferry,no_wikidata_entity,
+Dakar Leopold Sédar Senghor Memorial,no_wikidata_entity,
+Accra National Theatre,no_wikidata_entity,
+Ghent Gravensteen Castle,no_wikidata_entity,
+Leiden University,resolved,0.2162126564916782
+Amsterdam Anne Frank House,no_wikidata_entity,
+Dublin Trinity College Library,no_wikidata_entity,
+Oxford Bodleian Library,no_wikidata_entity,
+Cambridge King's College Chapel,no_wikidata_entity,
+London National Gallery,no_wikidata_entity,
+British Museum Reading Room,resolved,5.820647688616198e-05
+Patagonia El Chaltén,no_wikidata_entity,
+Colcord Ruins Tiwanaku,no_wikidata_entity,
+Galapagos Fernandina Island,no_wikidata_entity,
+Sao Paulo Ibirapuera Park,no_wikidata_entity,
+Lençóis Maranhenses Lagoons,no_wikidata_entity,
+Pelourinho Salvador,no_wikidata_entity,
+Pantanal Jaguar Safari,no_wikidata_entity,
+Fernando de Noronha Spinner Dolphins,no_wikidata_entity,
+Cartagena Bocachico Festival,no_wikidata_entity,
+Medellin Pablo Escobar Tour,no_wikidata_entity,
+La Guajira Desert,name_collision_only,63.909298718553664
+Tayrona National Park,resolved,3.634687199086293
+Venice Arsenal,no_wikidata_entity,
+Florence Orsanmichele,no_wikidata_entity,
+Bologna Porticoes,no_wikidata_entity,
+Siena Piazza del Campo,no_wikidata_entity,
+Lucca City Walls,no_wikidata_entity,
+Mantua Gonzaga Ducal Palace,no_wikidata_entity,
+Urbino Ducal Palace,no_wikidata_entity,
+Palermo Cathedral,resolved,0.17016027684621496
+Taormina Greek Theatre,no_wikidata_entity,
+Agrigento Valley of Temples,no_wikidata_entity,
+Syracuse Ortigia Island,no_wikidata_entity,
+Herculaneum Boat Sheds,no_wikidata_entity,
+Venice Piazza San Marco,no_wikidata_entity,
+Bangalore Cubbon Park,no_wikidata_entity,
+Mumbai Dhobi Ghat,no_wikidata_entity,
+Jodhpur Blue City,no_wikidata_entity,
+Dashashwamedh Ghat,resolved,0.49129535283224296
+Kolkata Howrah Bridge,no_wikidata_entity,
+Srinagar Dal Lake,no_wikidata_entity,
+Kaziranga Elephant Back Safari,no_wikidata_entity,
+Andaman Havelock Island,no_wikidata_entity,
+Cape Comorin Kanyakumari,no_wikidata_entity,
+Hampi Matanga Hill Sunrise,no_wikidata_entity,
+UNESCO Old City of Jerusalem,no_wikidata_entity,
+Interpol HQ,no_wikidata_entity,
+IMF Headquarters,no_wikidata_entity,
+WHO Geneva,no_wikidata_entity,
+NATO HQ,no_wikidata_entity,
+UN General Assembly,no_wikidata_entity,
+IUCN Red List HQ,no_wikidata_entity,
+ALMA Observatory,no_wikidata_entity,
+FAO HQ,no_wikidata_entity,
+IAEA Vienna,no_wikidata_entity,
+ICC The Hague,no_wikidata_entity,
+WHO AFRO,no_wikidata_entity,
+ISRO Sriharikota,no_wikidata_entity,
+ESA ESTEC,no_wikidata_entity,
+WTO Geneva,no_wikidata_entity,
+OPEC Vienna,no_wikidata_entity,
+UNESCO Headquarters,no_wikidata_entity,
+Central Park,resolved,0.25914541118313233
+Empire State Building,resolved,5.268350100871174e-05
+Brooklyn Bridge,resolved,0.23473328691656756
+Hollywood Sign,resolved,0.023904867877904693
+Getty Center,resolved,0.769963848915814
+Willis Tower,resolved,0.03091223230509503
+Millennium Park Cloud Gate,no_wikidata_entity,
+Freedom Trail,resolved,0.37531686415515736
+National Mall,resolved,0.35399567227424783
+French Quarter,resolved,0.0012231458826410697
+Old Quebec City,no_wikidata_entity,
+Rio Carnival,no_wikidata_entity,
+Big Ben,resolved,0.020957269891813037
+Mount Fuji,resolved,0.030850457211164597
+Palace of Westminster,resolved,0.04928962140107341
+National Gallery,resolved,0.07271264944380544
+Oxford Street,resolved,0.5709422524978383
+Canary Wharf,resolved,0.610697395897171
+Notre Dame Cathedral,name_collision_only,9938.557352822252
+Bordeaux Wine Region,no_wikidata_entity,
+Catacombs of Paris,resolved,0.4693514435830277
+Galapagos Islands,resolved,3.7065026379337826e-05
+Cartagena de Indias,no_wikidata_entity,
+Sintra Palaces,no_wikidata_entity,
+Kyoto Gion District,no_wikidata_entity,
+St Petersburg Hermitage,no_wikidata_entity,
+Moscow Kremlin,no_wikidata_entity,
+Jeju Hallasan,no_wikidata_entity,
+Changdeokgung Palace,no_wikidata_entity,
+Keukenhof Gardens,no_wikidata_entity,
+Kinderdijk Windmills,no_wikidata_entity,
+Gamla Stan Stockholm,no_wikidata_entity,
+St Paul's Cathedral,resolved,0.02534042048918732
+Istanbul Grand Bazaar,no_wikidata_entity,
+Bali Sacred Monkey Forest,no_wikidata_entity,
+Victoria Harbour,resolved,1.1443735666912336
+Incheon Airport,no_wikidata_entity,
+Chiang Mai Night Bazaar,resolved,1.5597184265653945
+Jungfraujoch,resolved,0.34129594083858134
+Dubrovnik City Walls,no_wikidata_entity,
+A historic European square famous for its medieval astronomical clock and Gothic skyline,no_wikidata_entity,
+Zhangjiajie National Forest,no_wikidata_entity,
+Jiuzhaigou Valley,resolved,6.319304462047948
+Yellow Mountains,no_wikidata_entity,
+Chengdu Giant Panda Base,no_wikidata_entity,
+Pingyao Ancient City,no_wikidata_entity,
+Huanglong Scenic Area,no_wikidata_entity,
+Dunhuang Mogao Caves,no_wikidata_entity,
+Guilin Reed Flute Cave,no_wikidata_entity,
+Wudang Mountains,resolved,9.180813094368284
+Cartagena Old City,no_wikidata_entity,
+Havana Old City,no_wikidata_entity,
+Easter Island,resolved,5.409281799665666e-05
+Buenos Aires La Boca,no_wikidata_entity,
+Miyajima Torii Gate,no_wikidata_entity,
+Kyoto Kinkakuji,no_wikidata_entity,
+Tokyo Senso-ji Temple,no_wikidata_entity,
+Nara Todai-ji Temple,no_wikidata_entity,
+Kenroku-en Garden,no_wikidata_entity,
+Nikko Toshogu Shrine,no_wikidata_entity,
+Himeji Castle,resolved,5.0449595044230575e-05
+Jigokudani Monkey Park,resolved,1.2421540898160335
+Okinawa Shuri Castle,no_wikidata_entity,
+Kumano Kodo Pilgrimage,no_wikidata_entity,
+Aokigahara Forest,no_wikidata_entity,
+Loire Valley Châteaux,no_wikidata_entity,
+Carnac Alignements,no_wikidata_entity,
+Gorges du Verdon,no_wikidata_entity,
+Sainte-Chapelle,resolved,18.895680758164637
+Étretat Cliffs,no_wikidata_entity,
+Lascaux Caves,no_wikidata_entity,
+Chamonix Mont Blanc,no_wikidata_entity,
+Cité de Carcassonne Inner Castle,no_wikidata_entity,
+Alsace Wine Route,no_wikidata_entity,
+Puy de Dôme,resolved,0.3307217798385626
+Saline Royale d'Arc-et-Senans,no_wikidata_entity,
+Palmyra Ruins,no_wikidata_entity,
+Fes El Bali Medina,no_wikidata_entity,
+Marrakech Jemaa el-Fna,no_wikidata_entity,
+Djinguereber Mosque,resolved,0.5201760247900286
+Musandam Fjords,no_wikidata_entity,
+Petra Siq Canyon,no_wikidata_entity,
+Al Ula Ancient City,no_wikidata_entity,
+Sanssouci Palace,resolved,0.9359496182367785
+Bavaria Rothenburg ob der Tauber,no_wikidata_entity,
+Rhine Valley Vineyards,no_wikidata_entity,
+Speyer Cathedral,resolved,0.21999722693087848
+Wieskirche,resolved,2.0029451510107137
+Lake Constance Meersburg,no_wikidata_entity,
+Hamburg Speicherstadt,no_wikidata_entity,
+Bamberg Old Town,no_wikidata_entity,
+Mosel Valley Cochem,no_wikidata_entity,
+Elbe Sandstone Mountains,resolved,12.827067303833907
+Rothenburg Christmas Market,no_wikidata_entity,
+Christ the Redeemer,resolved,0.009921654369435427
+Lisbon Belém Tower,no_wikidata_entity,
+Sintra Pena Palace,no_wikidata_entity,
+Porto Historic Centre,no_wikidata_entity,
+Douro Valley Vineyards,no_wikidata_entity,
+Jerónimos Monastery,resolved,0.23876620531816278
+Algarve Benagil Cave,no_wikidata_entity,
+Chapada Diamantina,resolved,35.32619338847348
+Batalha Monastery,resolved,0.06620857852730777
+Évora Roman Temple,no_wikidata_entity,
+Peneda-Gerês National Park,resolved,14.016765066405545
+Convento de Cristo Tomar,no_wikidata_entity,
+Azores São Miguel,no_wikidata_entity,
+Alentejo Megalithic Cromlech,no_wikidata_entity,
+Jeju Hallasan Volcano,no_wikidata_entity,
+Bulguksa Temple,no_wikidata_entity,
+Haeinsa Temple Tripitaka,no_wikidata_entity,
+Seoraksan National Park,resolved,4.52808386102322
+Changdeokgung Secret Garden,no_wikidata_entity,
+Jongmyo Shrine,no_wikidata_entity,
+DMZ Korean Border,no_wikidata_entity,
+Andong Hahoe Village,no_wikidata_entity,
+Jeju Seongsan Ilchulbong,no_wikidata_entity,
+Gyeongju Tumuli Park,no_wikidata_entity,
+Naejangsan Autumn Foliage,no_wikidata_entity,
+Hwaseong Fortress,resolved,0.6408182156259614
+Gwangjang Market Seoul,no_wikidata_entity,
+Jeonju Hanok Village,resolved,0.3218783415302403
+Saint Basil's Cathedral,no_wikidata_entity,
+Saint Petersburg Peterhof,no_wikidata_entity,
+Kizhi Island,no_wikidata_entity,
+Kazan Kremlin,no_wikidata_entity,
+Volga River Delta,no_wikidata_entity,
+Ural Mountains Dividing Continent,no_wikidata_entity,
+Kamchatka Volcanoes,no_wikidata_entity,
+Golden Ring Suzdal,no_wikidata_entity,
+Novodevichiy Convent,no_wikidata_entity,
+White Nights Saint Petersburg,no_wikidata_entity,
+Altai Mountains,name_collision_only,232.63876427829692
+Valley of the Temples Agrigento,no_wikidata_entity,
+Castel del Monte,resolved,0.5356590287760177
+Ephesus Ancient City,no_wikidata_entity,
+Pamukkale Travertines,no_wikidata_entity,
+Troy Ancient City,no_wikidata_entity,
+Safranbolu Old City,no_wikidata_entity,
+Nemrut Mountain,no_wikidata_entity,
+Aspendos Theatre,no_wikidata_entity,
+Hierapolis Necropolis,no_wikidata_entity,
+Assos Athena Temple,no_wikidata_entity,
+Trabzon Hagia Sophia,no_wikidata_entity,
+Bodie State Historic Park,resolved,0.31637995008267744
+Craters of the Moon National Monument,no_wikidata_entity,
+Cumberland Island,resolved,1.9778617554417688
+Mesa Verde Cliff Palace,no_wikidata_entity,
+Great Sand Dunes National Park,resolved,11.245204559209748
+Dry Tortugas Fort Jefferson,no_wikidata_entity,
+Bisti Badlands,no_wikidata_entity,
+Letchworth State Park,resolved,0.15444996644394218
+Cahokia Mounds,no_wikidata_entity,
+The Wave,resolved,0.03318740300446835
+Mammoth Cave National Park,resolved,0.9601315429078195
+Taos Pueblo,resolved,0.47476875753388714
+Bishop Castle,resolved,15.911296309369519
+Thor's Well,resolved,0.7206901453315814
+Devils Tower,resolved,3.03353948909369e-05
+Chaco Culture National Historical Park,resolved,1.0335928137655923
+Salvation Mountain,resolved,0.613395226506509
+Fallingwater,resolved,0.030899900562825187
+Hearst Castle,resolved,0.030887528831893538
+Bonaventure Cemetery,resolved,3.042908744308815
+Hamilton Pool Preserve,resolved,0.6253565688663877
+Apostle Islands Ice Caves,resolved,30.448404489794587
+Bannack Ghost Town,no_wikidata_entity,
+Natural Bridge State Resort Park,resolved,0.9556192881915025
+Ruby Falls,resolved,0.22253662060057022
+Montezuma Castle,resolved,1.39630906693922
+Valley of Fire State Park,resolved,2.314596668847258
+Lehman Caves,resolved,0.5529223834500655
+Dunluce Castle,resolved,0.23087303264854803
+Puzzlewood,resolved,4.018271806963072
+St. Michael's Mount,resolved,0.33143322269356756
+Glenfinnan Viaduct,resolved,0.7591670231742005
+Cheddar Gorge,resolved,0.3015712927293899
+Corfe Castle,resolved,0.2391352927789709
+The Dark Hedges,no_wikidata_entity,
+Portmeirion,no_wikidata_entity,
+Avebury Stone Circle,no_wikidata_entity,
+Fingal's Cave,resolved,0.582873048106176
+Lud's Church,resolved,2.0956406457827175
+Whitby Abbey,resolved,0.44224649277614125
+Durdle Door,resolved,0.2825848159943004
+Rosslyn Chapel,no_wikidata_entity,
+Kynance Cove,resolved,0.6878385989268008
+The Roaches,resolved,0.5619734899895764
+Rievaulx Abbey,resolved,3.191406724317602
+Puzzlewood Forest,no_wikidata_entity,
+Hopewell Rocks,no_wikidata_entity,
+Head-Smashed-In Buffalo Jump,resolved,0.239514906499664
+Spotted Lake,resolved,1.0191310162279008
+Nahanni National Park,no_wikidata_entity,
+Dinosaur Provincial Park,resolved,2.5796926204693453
+Signal Hill,resolved,0.13038960620658058
+Fathom Five National Marine Park,resolved,8.550167374778528
+Waterton Lakes National Park,resolved,2.429242466533814
+Cape Spear,resolved,0.18534984675684427
+L'Anse aux Meadows,resolved,0.7691856203294706
+Drumheller Hoodoos,no_wikidata_entity,
+Grasslands National Park,resolved,6.274225170714652
+Peggy's Cove,no_wikidata_entity,
+Writing-on-Stone Provincial Park,resolved,0.16117759717552993
+The Enchanted Forest,name_collision_only,7476.101061436607
+Wilpena Pound,resolved,5.31313990059705
+Purnululu National Park,resolved,15.960914405257634
+Port Arthur Historic Site,resolved,0.7716822949345516
+The Pinnacles Desert,no_wikidata_entity,
+Karlu Karlu Devils Marbles,no_wikidata_entity,
+Glow Worm Tunnel,no_wikidata_entity,
+Cape Tribulation,resolved,1.85321427250389
+Naracoorte Caves,no_wikidata_entity,
+Lake Hillier,resolved,0.5292248345868524
+Kakadu Ubirr Rock Art,no_wikidata_entity,
+Bungle Bungles,no_wikidata_entity,
+Wineglass Bay,resolved,2.9105345459057506
+Horizontal Falls,name_collision_only,55.70553277319028
+Coober Pedy Underground Church,no_wikidata_entity,
+Waitomo Glowworm Caves,resolved,1.2413651533235799
+Cathedral Cove,resolved,1.3698710563646321
+Moeraki Boulders,no_wikidata_entity,
+Cape Reinga,resolved,0.6054746208582176
+Hobbiton Movie Set,resolved,1.0674741832358414
+Punakaiki Pancake Rocks,no_wikidata_entity,
+Whakarewarewa,resolved,1.4544867468774552
+Lake Tekapo Church of the Good Shepherd,no_wikidata_entity,
+Stewart Island Oban,no_wikidata_entity,
+Castle Hill Rocks,no_wikidata_entity,
+Te Puia Geysers,no_wikidata_entity,
+Blue Lagoon Island,resolved,4.5675927243588115
+Brimstone Hill Fortress,no_wikidata_entity,
+Harrison's Cave,resolved,0.9746935345848432
+Pitons,resolved,2.945962018252656
+Nelson's Dockyard,resolved,0.956288942814289
+Bath Fountain Hotel Ruins,no_wikidata_entity,
+Green Grotto Caves,resolved,2.8158619045619706
+Dunnottar Castle,resolved,0.5177382873013333
+Bamburgh Castle,resolved,1.1000368556798366
+Lulworth Cove,resolved,0.2842664009482009
+The Needles,resolved,0.6110371178395606
+St Nectan's Glen,resolved,4.052401824518129
+Kasha-Katuwe Tent Rocks,no_wikidata_entity,
+Goblin Valley State Park,resolved,0.8694233006324668
+Painted Hills,resolved,3.3875817148264185
+Chiricahua National Monument,resolved,0.9151017478061545
+Little Bighorn Battlefield,no_wikidata_entity,
+Fort Ross,resolved,0.18530042390806814
+Hovenweep National Monument,resolved,1.3920476836393942
+Tallgrass Prairie Preserve,resolved,0.9858387804538258
+Garden of the Gods Illinois,no_wikidata_entity,
+El Morro National Monument,resolved,0.42434311914996525
+Custer State Park Needles Highway,no_wikidata_entity,
+Canyon de Chelly,resolved,6.418290530819819
+John Day Fossil Beds,no_wikidata_entity,
+Fort Clinch State Park,resolved,4.249314688130141
+Mendenhall Ice Caves,resolved,1.6521931444195213
+Myrtles Plantation,resolved,2.2289270323564057
+Old Car City,no_wikidata_entity,
+Silver Falls State Park,resolved,4.428852227074817
+Bixby Creek Bridge,resolved,0.5559172424026826
+Palo Duro Canyon,resolved,1.8535369472675267
+Navajo National Monument,resolved,1.4631429492297758
+Tonto Natural Bridge,resolved,0.725960734736005
+Fort Matanzas,resolved,0.5494475477060559
+Blue Spring State Park,resolved,0.9956855624938535
+Cedar Breaks National Monument,resolved,1.0231214682209646
+Oneonta Gorge,resolved,4.9065311909473515
+Blackwater Falls State Park,no_wikidata_entity,
+Pemaquid Point Lighthouse,no_wikidata_entity,
+Blarney Castle,resolved,0.5707879321365726
+Kylemore Abbey,resolved,0.6789603772226803
+Slieve League Cliffs,no_wikidata_entity,
+Glendalough Monastic Site,no_wikidata_entity,
+Mussenden Temple,resolved,1.7515817759983698
+Castle Stalker,resolved,4.33179086408584
+Wistman's Wood,resolved,1.4763097472118942
+Staithes Harbour,no_wikidata_entity,
+Kimmeridge Bay,resolved,7.295947760269195
+Bay of Fundy Hopewell Caves,no_wikidata_entity,
+Haida Gwaii,resolved,27.798770058383226
+Athabasca Sand Dunes,no_wikidata_entity,
+Singing Sands Beach,no_wikidata_entity,
+Parliament Hill Catacombs,no_wikidata_entity,
+Cape Breton Highlands,resolved,11.705528930765505
+Kakabeka Falls,resolved,1.9863692644583881
+Maria Island Painted Cliffs,no_wikidata_entity,
+Remarkable Rocks,no_wikidata_entity,
+Mount Field National Park,resolved,3.9266505411020383
+Tunnel Beach,resolved,5.046025393636488
+Wharariki Beach,resolved,0.9080790491863185
+Mitre Peak,resolved,6.086548899924947
+Fort Charlotte,resolved,1.123568686735505
+Bathsheba Rock Pools,no_wikidata_entity,
+Black Sand Basin,name_collision_only,11732.274112053485
+Cape Palliser Lighthouse,resolved,0.7669171731245605
+Coromandel Driving Creek Railway,no_wikidata_entity,
+Eilean Donan Castle,resolved,0.8044562919947951
+Farne Islands,resolved,1.4471370265294494
+Janes Island Marshes,no_wikidata_entity,
+Providence Canyon,name_collision_only,2605.3104106088895
+Caddo Lake,resolved,13.119064440194986
+Natural Bridges National Monument,resolved,1.2205165123846344
+Valley of the Moon,name_collision_only,502.59126879228955
+Castle Craig,resolved,3.9134911676579507
+Baxter State Park,resolved,15.04409406767314
+White Sands Dunes,no_wikidata_entity,
+Matanuska Glacier,resolved,18.339217745646938
+Dry Falls,resolved,1.9489957219535758
+El Yunque Rainforest,no_wikidata_entity,
+Cabot Trail Skyline,no_wikidata_entity,
+Tikal-inspired Coral Castle,no_wikidata_entity,
+Rosedale Suspension Bridge,no_wikidata_entity,
+Lake Matheson Mirror Lake,no_wikidata_entity,
+Katherine Gorge,resolved,13.056839254762796
+Wave Rock,resolved,1.18483796030843
+Montmorency Falls,resolved,0.8553663032250505
+Daintree Mossman Gorge,no_wikidata_entity,
+Cape Perpetua,resolved,1.1944982516031086
+Bodie Island Lighthouse,no_wikidata_entity,
+Roanoke Marshes Lighthouse,no_wikidata_entity,
+Old Sheldon Church Ruins,resolved,2.4323958596226034
+Driftless Area Caves,no_wikidata_entity,
+Cueva Ventana,resolved,4.432021311062699
+Bonavista Lighthouse,no_wikidata_entity,
+Giant's House Akaroa,no_wikidata_entity,
+Cape Hillsborough,resolved,1.6000713169077425
+Dunedin Railway Station,no_wikidata_entity,
+Hellfire Pass,resolved,3.372916917498284
+Castle Hill Lighthouse,no_wikidata_entity,
+Pictured Rocks Lakeshore,no_wikidata_entity,
+Fort Union Trading Post,no_wikidata_entity,
+Lost Sea Adventure,no_wikidata_entity,
+Lake Superior Sea Caves,no_wikidata_entity,
+Bandelier Cliff Dwellings,no_wikidata_entity,
+Chimney Rock Colorado,no_wikidata_entity,
+Devils Kettle Falls,no_wikidata_entity,
+Tule Lake Lava Beds,no_wikidata_entity,
+Mystic Seaport Village,no_wikidata_entity,
+Blasket Islands,resolved,1.5217467262158382
+Fanad Head Lighthouse,no_wikidata_entity,
+Mourne Mountains,resolved,8.87692431602683
+Smoo Cave,resolved,0.8712691731041959
+Castle Campbell,resolved,0.9558013884843565
+Mawlynnong Living Root Bridges,no_wikidata_entity,
+Dholavira Ruins,no_wikidata_entity,
+Chand Baori,resolved,1.0287774420815752
+Athirapally Falls,no_wikidata_entity,
+Yana Caves,no_wikidata_entity,
+Mandu Fort City,no_wikidata_entity,
+Chettinad Mansions,no_wikidata_entity,
+Lonar Crater Lake,no_wikidata_entity,
+Tawang Monastery,resolved,0.9652429257644961
+Majuli River Island,no_wikidata_entity,
+Mawphlang Sacred Forest,no_wikidata_entity,
+Maluti Temples,no_wikidata_entity,
+Rakhigarhi,resolved,15.710062082610133
+Kudremukh Hills,no_wikidata_entity,
+Patan Rani ki Vav,no_wikidata_entity,
+Pangong Tso,resolved,12.404307331413799
+Spiti Key Monastery,no_wikidata_entity,
+Madai Caves,name_collision_only,4781.70471984261
+Jageshwar Temples,no_wikidata_entity,
+Orchha Cenotaphs,no_wikidata_entity,
+Bekal Fort,resolved,0.8245301986719301
+Tarkarli Beach,no_wikidata_entity,
+Kondapalli Fort,resolved,1.0001016555770859
+Saspol Caves,resolved,35.43451300681077
+Kaas Pathar,no_wikidata_entity,
+Daringbadi Hills,no_wikidata_entity,
+Kalinjar Fort,resolved,0.1910851248164418
+Champaner Archaeological Park,no_wikidata_entity,
+Munsiyari,no_wikidata_entity,
+Sandakphu,no_wikidata_entity,
+Shettihalli Rosary Church,resolved,20.807466042776383
+Phugtal Monastery,no_wikidata_entity,
+Ravangla Buddha Park,no_wikidata_entity,
+Socotra Dragon Blood Trees,no_wikidata_entity,
+Derinkuyu Underground City,no_wikidata_entity,
+Meteora Monasteries,no_wikidata_entity,
+Lake Retba,resolved,0.6292326913085875
+Tikal Temples,no_wikidata_entity,
+Kuelap Fortress,no_wikidata_entity,
+Zhangye Danxia,no_wikidata_entity,
+Bromo Tengger Caldera,no_wikidata_entity,
+Sigiriya Rock Fortress,no_wikidata_entity,
+Ait Benhaddou,no_wikidata_entity,
+Lake Natron,resolved,3.706502304615169e-05
+Choquequirao Ruins,no_wikidata_entity,
+Jeita Grotto,resolved,0.9530363525463351
+Jeti-Oguz Canyon,no_wikidata_entity,
+Huacachina Oasis,no_wikidata_entity,
+Mount Nemrut,resolved,0.1747864424402162
+Aogashima Volcano,no_wikidata_entity,
+Marble Caves,no_wikidata_entity,
+Mogao Caves,resolved,0.030887535348162968
+Yakushima Cedar Forest,no_wikidata_entity,
+Alamut Castle,resolved,1.2905789488388069
+Masada Fortress,no_wikidata_entity,
+Kairouan Great Mosque,no_wikidata_entity,
+Fann Mountains,resolved,9.266219621101355
+Tiahuanaco Ruins,no_wikidata_entity,
+Raja Ampat Islands,resolved,5.1893470187357296e-05
+Kotor Old Town,no_wikidata_entity,
+Svalbard Ice Caves,no_wikidata_entity,
+Kelimutu Crater Lakes,no_wikidata_entity,
+Samarqand Registan,no_wikidata_entity,
+Trolltunga Cliff,no_wikidata_entity,
+Mount Huangshan,no_wikidata_entity,
+Rila Monastery,resolved,5.80205369911404
+Stone Forest Shilin,no_wikidata_entity,
+Ancient Merv,no_wikidata_entity,
+Bukhara Ark Fortress,no_wikidata_entity,
+Mount Ararat,resolved,0.2589961084331107
+Petra Monastery Trail,no_wikidata_entity,
+Kawah Ijen Blue Fire,no_wikidata_entity,
+Yungang Grottoes,resolved,1.4358471500734744
+Ta Prohm Jungle Temple,no_wikidata_entity,
+Blyde River Canyon,resolved,1.3346101899743374
+Bangalore Palace,no_wikidata_entity,
+Lalbagh Botanical Garden,no_wikidata_entity,
+Visvesvaraya Museum,no_wikidata_entity,
+Bull Temple,no_wikidata_entity,
+Gulbarga Fort,resolved,1.8925813813639447
+Bugle Rock Park,no_wikidata_entity,
+Gavi Gangadhareshwara Temple,resolved,0.27957664211870925
+Chamundi Temple,no_wikidata_entity,
+Khwaja Banda Nawaz Museum,no_wikidata_entity,
+Sharana Basaveshwara Temple,resolved,0.8091768642352838
+Haft Gumbaz,no_wikidata_entity,
+Elephanta Island Ferry Terminal,no_wikidata_entity,
+Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,resolved,0.20492611280962905
+Chand Minar,resolved,0.18297928770541608
+Chini Mahal,no_wikidata_entity,
+Martand Sun Temple,resolved,3.3385856014262587
+Achabal Garden,no_wikidata_entity,
+Kokernag Springs,no_wikidata_entity,
+Verinag Garden,no_wikidata_entity,
+Salar Jung Museum,resolved,1.5708403600739542
+Statue of equality,no_wikidata_entity,
+Statue of Prosperity,resolved,25.26521093623181
+Thanjavur Maratha Palace,resolved,0.8338232535810359
+Saraswathi Mahal Library,resolved,0.8437102811318422
+Schwartz Church,resolved,1.4734797983621883
+Sivaganga Park,no_wikidata_entity,
+Chandni Chowk,resolved,0.36122237335767293
+Raj Ghat,no_wikidata_entity,
+Salimgarh Fort,resolved,0.248405865858579
+Feroz Shah Kotla,resolved,0.776692286485901
+Rohtasgarh Fort,resolved,38.151993414744524
+Tomb of Hasan Khan Suri,no_wikidata_entity,
+Maner Sharif,resolved,1.7215114315940947
+Takht Sri Kesgarh Sahib,no_wikidata_entity,
+Bhakra Nangal Dam,no_wikidata_entity,
+Jyotisar,resolved,5.568779923192169
+Sannihit Sarovar,resolved,0.5585798661760204
+Sheikh Chilli's Tomb,resolved,0.22471104138600703
+Mukteswar Temple,no_wikidata_entity,
+Rajarani Temple,resolved,0.9873197895655832
+Ekamra Haat,no_wikidata_entity,
+Nandankanan Zoological Park,resolved,1.2133072194168582
+Bindusagar,no_wikidata_entity,
+Karni Mata Temple,resolved,1.0905880499898082
+Lalgarh Palace,resolved,1.791386844158202
+Rampuria Havelis,no_wikidata_entity,
+Gajner Palace,no_wikidata_entity,
+National Research Centre on Camel,resolved,9.573734367999288
+Ward’s Lake,no_wikidata_entity,
+Don Bosco Museum,no_wikidata_entity,
+Umiam Lake,resolved,2.1722344201731993
+Sendra Island,no_wikidata_entity,
+INA Memorial,no_wikidata_entity,
+Munich Museum,no_wikidata_entity,
+Moorish Castle,name_collision_only,462.15614030916646
+Via Condotti,no_wikidata_entity,
+Piazza di Spagna,resolved,0.6642861797881529
+Villa Borghese,resolved,0.6704478921913741
+Broome Cable Beach,no_wikidata_entity,
+Mitchell Falls,resolved,0.8067812660847247
+Windjana Gorge,resolved,2.755973636389377
+Echidna Chasm,no_wikidata_entity,
+Cathedral Gorge,name_collision_only,13557.449542952529
+Kununurra,resolved,0.9808468535540021
+Lake Argyle,resolved,24.34137755946606
+Mirima National Park,resolved,3.4450873349571998
+Ivanhoe Crossing,no_wikidata_entity,
+Zebra Rock Gallery,no_wikidata_entity,
+Piccaninny Creek,resolved,23.665440620358265
+Mini Palms Gorge,no_wikidata_entity,
+Purnululu Visitor Centre,no_wikidata_entity,
+Theodore Roosevelt National Park,resolved,1.7854377309231215
+Fort Buford,name_collision_only,113.43080902609653
+Makoshika State Park,resolved,2.9294888641283894
+Cherohala Skyway,no_wikidata_entity,
+Valles Caldera,resolved,4.245003042101929
+Santa Fe,resolved,3.4676328940389283
+Tsankawi Ruins,no_wikidata_entity,
+Mesa Verde National Park,resolved,3.3825683587459046
+Aztec Ruins National Monument,resolved,0.825860843486657
+Shiprock,resolved,0.05446193466371302
+Ohiopyle State Park,resolved,5.432537308306276
+Kentuck Knob,resolved,6.464993775907389
+Laurel Highlands,resolved,24.7127717153588
+Fort Necessity,resolved,0.7976006961799248
+Medora Musical,resolved,1.2985162559544372
+Cape Hatteras Lighthouse,resolved,0.37074005984420455
+Jockey’s Ridge,no_wikidata_entity,
+Wright Brothers National Memorial,resolved,0.18955634837825636
+Sisupalgarh Fortified City,no_wikidata_entity,
+Uparkot Fort,resolved,1.2144551602491407
+Vantawng Falls,resolved,42.50412480748911
+Kittur Fort,resolved,6.981830731506782
+Talatal Ghar,resolved,1.3436036888447629
+Krem Liat Prah Cave,no_wikidata_entity,
+Mawphlang Sacred Grove,no_wikidata_entity,
+Kareng Ghar,resolved,12.049755037525136
+Akhnoor Fort,resolved,2.7898288544263967
+Mubarak Mandi Palace,resolved,2.430000232346595
+Chandubi Lake,resolved,21.827870506711104
+Ntangki National Park,resolved,25.24151071517117
+Rajrappa Temple,no_wikidata_entity,
+Jahaz Mahal,resolved,1.0230306950352435
+Dibru-Saikhowa National Park,resolved,1.6813276194196276
+Ramappa Temple Tank Complex,no_wikidata_entity,
+Padmanabhapuram Palace,resolved,0.5769294086627267
+Chitradurga Fort,resolved,1.908045904652157
+Reiek Heritage Village,no_wikidata_entity,
+Buxa Fort,resolved,1.090509685871658
